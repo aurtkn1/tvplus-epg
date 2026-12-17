@@ -6494,7 +6494,7 @@ Dünyada ve Türkiye&apos;de olup biten tüm gelişmeler Ana Haber&apos;de izley
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261215/32/150018541629e87fbbce.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261215/39/150018541628e87fbbce.jpg" />
   </programme>
-  <programme start="20261217170000 +0000" stop="20261217212000 +0000" channel="StarTV.tr@SD">
+  <programme start="20261217170000 +0000" stop="20261217211500 +0000" channel="StarTV.tr@SD">
     <title lang="tr">Sevdiğim Sensin</title>
     <desc lang="tr">Erkan, Dicle’nin hastalığını öğrendiği anda hayatının en zor ikilemiyle karşı karşıya kalır. Bir yanda dünyaya gelmesini bekledikleri bebekleri, diğer yanda Dicle’nin hayatı vardır. Dicle’nin bebeğini dünyaya getirme konusundaki kararlılığı karşısında daha fazla direnemeyen Erkan, sonunda hem Dicle’nin hem de bebeklerinin hayatı için savaşmaya karar verir.</desc>
     <category lang="tr">Dizi</category>
@@ -7578,6 +7578,13 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/61/220432478267e87f1bca.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/2/220432478266e87f1bca.jpg" />
   </programme>
+  <programme start="20261217211500 +0000" stop="20261218000000 +0000" channel="StarTV.tr@SD">
+    <title lang="tr">Tuzlu Kahve</title>
+    <desc lang="tr">İstanbul&apos;un köklü ve varlıklı ailelerinden birinin torunu olan Derin, evlenip yuva kurmayı en büyük hedefi haline getirmiş genç bir kadındır. Ancak uzun süredir devam eden ilişkisine rağmen bir türlü gerçekleşmeyen düğün hazırlıkları ve ailesinin bitmek bilmeyen beklentileri, onu her geçen gün daha fazla baskı altına almaktadır. Diğer tarafta ise yıllardır yurt dışında yaşayan Mehmet, ailevi sebeplerle Türkiye&apos;ye döner. Başarılı, kendi ayakları üzerinde duran ve hayatını alıştığı düzende sürdürmek isteyen Mehmet&apos;in dönüşü, ailesi için yeni umutların başlangıcı olur. Özellikle annesi, oğlunun artık ülkesine, ailesine ve kuracağı yeni hayata bağlanmasını istemektedir.</desc>
+    <category lang="tr">Dizi</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/22/075311874284e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/70/075311874283e87ecbc8.jpg" />
+  </programme>
   <programme start="20261217211500 +0000" stop="20261217213500 +0000" channel="TRTCocuk.tr@SD">
     <title lang="tr">Maysa ve Bulut</title>
     <desc lang="tr">Yörük obası olan Akçaoba ve burada yaşayan beş ailenin kültürlerini, masallarını, yaşantılarını, geleneklerini Maysa ve Bulut&apos;un gözüyle keşfe çıkalım mı? Maysa küçük bir yörük kızı. Çobanlık yapan Bulut ise Maysa&apos;nın en yakın arkadaşı. Bu iki arkadaşın oyunlar, maceralar, türküler ve masallarla dolu yaşamları hem eğlendiriyor hem de yörüklerin hayatı hakkında bilgi veriyor.</desc>
@@ -7619,13 +7626,6 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
     <category lang="tr">Belgesel</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/4/220426480469e87ecbc8.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/44/220426480468e87ecbc8.jpg" />
-  </programme>
-  <programme start="20261217212000 +0000" stop="20261218000000 +0000" channel="StarTV.tr@SD">
-    <title lang="tr">Dizi</title>
-    <desc lang="tr">Star TV&apos;nin sevilen yerli dizileri tekrar bölümleriyle ekrana geliyor.</desc>
-    <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/7/220420238020e87fbbce.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/51/220420238019e87fbbce.jpg" />
   </programme>
   <programme start="20261217212000 +0000" stop="20261217222000 +0000" channel="ATV.tr@SD">
     <title lang="tr">Nihat Hatipoğlu ile Dosta Doğru</title>
@@ -14497,12 +14497,14 @@ Yarışmacılar, 3 milyon TL&apos;lik büyük ödüle ulaşmak için genel kült
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/88/220426314802e87fbbce.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/73/220426314801e87fbbce.jpg" />
   </programme>
-  <programme start="20261218170000 +0000" stop="20261218213000 +0000" channel="StarTV.tr@SD">
-    <title lang="tr">Dizi</title>
-    <desc lang="tr">Star TV&apos;nin sevilen yerli dizileri tekrar bölümleriyle ekrana geliyor.</desc>
-    <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/86/220420241100e87fbbce.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/14/220420241099e87fbbce.jpg" />
+  <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="StarTV.tr@SD">
+    <title lang="tr">Hababam Sınıfı</title>
+    <desc lang="tr">Okulda öğretmen ve öğrencilerin hayatını cehenneme çeviren, okul kurallarını tanımayan, haylaz öğrencilerden kurulu sınıfı nam-ı diğer Hababam Sınıfı bu kez sert kayaya çarpıyor. İnek Şaban, Güdük Necmi, Damat Ferit Domdom Ali, Tulum Hayri, Hayta İsmail, okulun hizmetlisi Hafize Ana, Özel Çamlıca Lisesi&apos;ne yeni atanan müdür muavini ve tarih öğretmeni Mahmut Hoca ile kendilerine has bir seremoni ile tanışırlar... Takma adıyla Kel Mahmut, daha ilk gün rengini belli eder ancak 
+
+Hababam Sınıfı yeni muavine pabuç bırakmamaya kararlıdır. Mahmut Hoca, cezaları ile Hababamı dize getirmeye çalışırken insanlığı ile de onlara büyük yardımlarda bulunacaktır. Ancak Hababam Sınıfı&apos;nın gözlerini intikam hırsı bürümüştür.</desc>
+    <category lang="tr">Film</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/27/075311874292e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/77/075311874291e87ecbc8.jpg" />
   </programme>
   <programme start="20261218170000 +0000" stop="20261218194500 +0000" channel="NOWTV.tr@SD">
     <title lang="tr">Ömür Usta</title>
@@ -14996,6 +14998,13 @@ Borsa, döviz, faiz oranları ve dünya borsalarındaki hareketlilikle ilgili en
     <category lang="tr">Spor</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261215/51/220429803291e87f1bca.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261215/60/220429803290e87f1bca.jpg" />
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218213000 +0000" channel="StarTV.tr@SD">
+    <title lang="tr">Dizi</title>
+    <desc lang="tr">Star TV&apos;nin sevilen yerli dizileri tekrar bölümleriyle ekrana geliyor.</desc>
+    <category lang="tr">Dizi</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/11/075311875300e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/71/075311875299e87ecbc8.jpg" />
   </programme>
   <programme start="20261218190000 +0000" stop="20261218201000 +0000" channel="BloombergHT.tr@SD">
     <title lang="tr">Küresel Piyasalar</title>
