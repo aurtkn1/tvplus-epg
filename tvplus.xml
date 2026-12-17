@@ -5868,9 +5868,9 @@ Her zaman macera arayan Belle ve Sebastian, ne olursa olsun herkesin yardımına
   </programme>
   <programme start="20261217152000 +0000" stop="20261217152500 +0000" channel="TRTAvaz.tr@SD">
     <title lang="tr">Azerbaycan Haber</title>
-    <desc lang="tr">Haber Programı</desc>
+    <desc lang="tr">Türkiye, Azerbaycan, dünya ve Türk dünyası coğrafyasındaki sıcak gelişmeler Azerbaycan Türkçesi ile aktarılıyor.</desc>
     <category lang="tr">Haber</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/20/220449401566e8800bd0.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/12/150017266579e87fbbce.jpg" />
   </programme>
   <programme start="20261217152500 +0000" stop="20261217155000 +0000" channel="DiscoveryChannel.tr@SD">
     <title lang="tr">Nasıl Yapılır?</title>
@@ -6008,11 +6008,10 @@ Futboldan basketbola, tenis ve voleybola kadar geniş bir yelpazede sporun farkl
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261211/95/220433556715e87ecbc8.jpg" />
   </programme>
   <programme start="20261217154500 +0000" stop="20261217160000 +0000" channel="TRTTurk.tr@SD">
-    <title lang="tr">Mikrofon Senin Yunanistan</title>
-    <desc lang="tr">Yurt dışında yaşayan Türk vatandaşlarının hikâyelerini ve memleket özlemlerini konu alan bir sokak röportajı ve kültür programı ekrana geliyor.</desc>
+    <title lang="tr">Mikrofon Senin Karadağ</title>
     <category lang="tr">Yaşam</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/65/220442270917e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/1/220442270916e87f1bca.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/22/150019823687e8805bd2.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/49/150019823686e8805bd2.jpg" />
   </programme>
   <programme start="20261217154500 +0000" stop="20261217161600 +0000" channel="CNNTurk.tr@SD">
     <title lang="tr">Ana Haber</title>
@@ -6205,12 +6204,12 @@ Deneyimli spiker Nazlı Çelik&apos;in sunduğu Star Haber&apos;de gündemdeki o
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261210/32/000521041779e87fbbce.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261210/63/000521041778e87fbbce.jpg" />
   </programme>
-  <programme start="20261217160000 +0000" stop="20261217163000 +0000" channel="TRTTurk.tr@SD">
-    <title lang="tr">Temizlik Kulübü</title>
-    <desc lang="tr">Almanya&apos;da yaşayan Ayşe&apos;nin ailesi, yaşadıkları olumsuzluklar sonrası Türkiye&apos;ye döner. Ayşe burada yeni bir okul ortamında bilim, müzik ve arkadaşlıkla iyileşme sürecine girer. Ayşe&apos;nin arkadaşlarından Cemil obeziteyle, Ceylan ise dijital bağımlılıkla mücadele etmektedir. Dayanışma, merak ve keşifle zorlukların aşılmasını konu alan programda; her bölümde bir orijinal şarkı, eğitici deneyler ve renkli bir anlatım bulunur.</desc>
-    <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/49/220442270925e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/18/220442270924e87f1bca.jpg" />
+  <programme start="20261217160000 +0000" stop="20261217161000 +0000" channel="TRTTurk.tr@SD">
+    <title lang="tr">Sır</title>
+    <desc lang="tr">Tasavvuf yolunun mensupları mutasavvıflar Sır programı ile ele alınıyor.</desc>
+    <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/34/150019823695e8805bd2.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/50/150019823694e8805bd2.jpg" />
   </programme>
   <programme start="20261217160000 +0000" stop="20261217170000 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Uçak Kazası Raporu</title>
@@ -6233,6 +6232,13 @@ Borsa, döviz, faiz oranları ve dünya borsalarındaki hareketlilikle ilgili en
     <category lang="tr">Finans</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261211/26/220433557740e87ecbc8.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261211/91/220433557739e87ecbc8.jpg" />
+  </programme>
+  <programme start="20261217161000 +0000" stop="20261217162000 +0000" channel="TRTTurk.tr@SD">
+    <title lang="tr">Sır</title>
+    <desc lang="tr">Tasavvuf yolunun mensupları mutasavvıflar Sır programı ile ele alınıyor.</desc>
+    <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/58/150019824703e8805bd2.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/85/150019824702e8805bd2.jpg" />
   </programme>
   <programme start="20261217161500 +0000" stop="20261217170000 +0000" channel="DiscoveryChannel.tr@SD">
     <title lang="tr">Alaska&apos;yı Mesken Tuttuk</title>
@@ -6261,7 +6267,8 @@ yanıt veriyor.</desc>
     <title lang="tr">Semavi Hisler</title>
     <desc lang="tr">TRT İstanbul Radyosu ney sanatçımız Furkan Necipoğlu ve ona eşlik eden saz sanatçılarıyla tasavvuf musikisinin seçkin eserleri ekranda...</desc>
     <category lang="tr">Müzik</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/43/220437990136e87fbbce.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/6/150016906660e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/67/150016906659e87f6bcc.jpg" />
   </programme>
   <programme start="20261217161600 +0000" stop="20261217162300 +0000" channel="CNNTurk.tr@SD">
     <title lang="tr">Piyasa Ekranı</title>
@@ -6281,6 +6288,11 @@ yanıt veriyor.</desc>
     <category lang="tr">Çocuk</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261211/74/220447390195e87f6bcc.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261211/94/220447390194e87f6bcc.jpg" />
+  </programme>
+  <programme start="20261217162000 +0000" stop="20261217183000 +0000" channel="TRTTurk.tr@SD">
+    <title lang="tr">Şeb - İ Arus - 753. Vuslat Yıldönümü Törenleri</title>
+    <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/15/150019824709e8805bd2.jpg" />
   </programme>
   <programme start="20261217162300 +0000" stop="20261217163000 +0000" channel="CNNTurk.tr@SD">
     <title lang="tr">Kış Havası</title>
@@ -6330,13 +6342,6 @@ yanıt veriyor.</desc>
     <category lang="tr">Eğlence</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261210/41/000521041785e87fbbce.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261210/34/000521041784e87fbbce.jpg" />
-  </programme>
-  <programme start="20261217163000 +0000" stop="20261217173000 +0000" channel="TRTTurk.tr@SD">
-    <title lang="tr">Alman Kuzusu</title>
-    <desc lang="tr">Jens henüz 3 yaşındayken, Çankırılı Şerife teyzeye emanet edilir. Büyüyüp Alman genç bir doktor olan Jens Glaser, ayrılan asistanı yerine onu büyüten Türk ailenin kızı olan Zeynep&apos;i alır. Dizi, Jens&apos;in Zeynep&apos;e ve ailesine yakınlaşabilmek için radikal bir karar alıp Musti&apos;ye dönüşmesi etrafında gelişen olayları konu alıyor.</desc>
-    <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/40/220442270933e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/11/220442270932e87f1bca.jpg" />
   </programme>
   <programme start="20261217163000 +0000" stop="20261217173700 +0000" channel="CNNTurk.tr@SD">
     <title lang="tr">Ana Haber</title>
@@ -6561,8 +6566,8 @@ Dünyada ve Türkiye&apos;de olup biten tüm gelişmeler Ana Haber&apos;de izley
     <title lang="tr">Güneşli Günler</title>
     <desc lang="tr">Toroslarda keçi sürüleri ve kıl çadırlar arasında konargöçer bir hayat sürdüren Sarıkeçili Yörüğü ailenin yaşamı, Güneş&apos;in üniversite sınavında Türkiye birincisi olmasıyla değişiyor. Kızlarının hayallerini kendi hayalleri bilen aile, onun geleceği için yıllardır sürdürdükleri yaşamı geride bırakmayı göze alıyor. Eşyalarını kırmızı kamyonetlerine yükleyip umutla İstanbul&apos;a doğru yola çıkan aile, şehrin lüks bir apartmanında yaşayan akrabalarının kapısını çalıyor. Bu yolculuk yalnızca onların değil, karşılarına çıkacak insanların da hayatını değiştirecek yepyeni bir hikâyenin başlangıcı oluyor.</desc>
     <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/37/060019563187e87ecbc8.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/60/060019563186e87ecbc8.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/47/150017647591e87fbbce.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/32/150017647590e87fbbce.jpg" />
   </programme>
   <programme start="20261217170000 +0000" stop="20261217220000 +0000" channel="DreamTurk.tr@SD">
     <title lang="tr">Dream Türk En İyiler</title>
@@ -6695,13 +6700,6 @@ Türkiye&apos;nin nabzı nerede atıyorsa, sokağın gündemi neyse, sahanın ge
     <category lang="tr">Haber</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261211/86/220504834956e87f6bcc.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261211/39/220504834955e87f6bcc.jpg" />
-  </programme>
-  <programme start="20261217173000 +0000" stop="20261217190000 +0000" channel="TRTTurk.tr@SD">
-    <title lang="tr">Seksenler</title>
-    <desc lang="tr">Seksenli yıllarda İstanbul&apos;un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
-    <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/57/220442270941e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/79/220442270940e87f1bca.jpg" />
   </programme>
   <programme start="20261217173000 +0000" stop="20261217193000 +0000" channel="SSport2.tr@SD">
     <title lang="tr">NBA</title>
@@ -6922,6 +6920,13 @@ Borsa, döviz, faiz oranları ve dünya borsalarındaki hareketlilikle ilgili en
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261211/51/220418147768e8805bd2.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261211/13/220418147767e8805bd2.jpg" />
   </programme>
+  <programme start="20261217183000 +0000" stop="20261217200000 +0000" channel="TRTTurk.tr@SD">
+    <title lang="tr">Seksenler</title>
+    <desc lang="tr">Seksenli yıllarda İstanbul&apos;un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
+    <category lang="tr">Dizi</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/45/150019824716e8805bd2.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/13/150019824715e8805bd2.jpg" />
+  </programme>
   <programme start="20261217183000 +0000" stop="20261217204500 +0000" channel="SinemaTV.tr@SD">
     <title lang="tr">The Kiss</title>
     <desc lang="tr">Anton adlı genç bir süvari subayı adayı, eğitimini tamamlamayı hayatındaki en büyük öncelik haline getirmiştir; ancak bir tatbikat sırasında bölüğünü yerel bir barona yardım etmeye yönlendirir ve burada kaza geçirmiş olan baronun kızı Edith&apos;le tanışır.</desc>
@@ -6988,8 +6993,8 @@ Borsa, döviz, faiz oranları ve dünya borsalarındaki hareketlilikle ilgili en
     <title lang="tr">Fenerbahçe Tarfin - Maccabi Tel Aviv</title>
     <desc lang="tr">Euroleague 18. Hafta Maçı</desc>
     <category lang="tr">Spor</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/22/220419146827e87f1bca.webp" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/76/220419146826e87f1bca.webp" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/46/150016870504e87f1bca.webp" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/96/150016870503e87f1bca.webp" />
   </programme>
   <programme start="20261217190000 +0000" stop="20261217201000 +0000" channel="BloombergHT.tr@SD">
     <title lang="tr">Küresel Piyasalar</title>
@@ -7011,13 +7016,6 @@ Borsa, döviz, faiz oranları ve dünya borsalarındaki hareketlilikle ilgili en
     <category lang="tr">Film</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261211/14/220419194631e87f6bcc.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261211/93/220419194630e87f6bcc.jpg" />
-  </programme>
-  <programme start="20261217190000 +0000" stop="20261217203000 +0000" channel="TRTTurk.tr@SD">
-    <title lang="tr">Beni Böyle Sev</title>
-    <desc lang="tr">Beni Böyle Sev... Genç yaşlarında, ilk görüşte birbirlerine âşık olan üniversite öğrencisi bir çiftin hikâyesi...</desc>
-    <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/47/220442271949e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/93/220442271948e87f1bca.jpg" />
   </programme>
   <programme start="20261217190000 +0000" stop="20261217210000 +0000" channel="SportsTV.tr@SD">
     <title lang="tr">İtalya Basketbol Ligi</title>
@@ -7137,8 +7135,8 @@ Ali&apos;nin kızını almak için İzmir&apos;e geldiğini öğrenen Zeynep ön
     <title lang="tr">Real Madrid - Valencia Basket</title>
     <desc lang="tr">Euroleague 18. Hafta Maçı</desc>
     <category lang="tr">Spor</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/73/220417130973e87fbbce.webp" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/94/220417130972e87fbbce.webp" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/40/150018471276e8800bd0.webp" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/67/150018471275e8800bd0.webp" />
   </programme>
   <programme start="20261217195000 +0000" stop="20261217203500 +0000" channel="DiscoveryChannel.tr@SD">
     <title lang="tr">Gümrük Kontrol: İsveç</title>
@@ -7243,8 +7241,8 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
     <title lang="tr">Kızılyıldız - Trabzonspor</title>
     <desc lang="tr">Kızılyıldız ile Trabzonspor, UEFA Avrupa Konferans Ligi grup maçında karşı karşıya geliyor.</desc>
     <category lang="tr">Spor</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/66/060019563193e87ecbc8.webp" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/13/060019563192e87ecbc8.webp" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/50/150017648597e87fbbce.webp" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/20/150017648596e87fbbce.webp" />
   </programme>
   <programme start="20261217200000 +0000" stop="20261217223000 +0000" channel="UlkeTV.tr@SD">
     <title lang="tr">Ülkede Bu Gece</title>
@@ -7253,12 +7251,19 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261210/0/000524123025e8800bd0.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261210/26/000524123024e8800bd0.jpg" />
   </programme>
+  <programme start="20261217200000 +0000" stop="20261217213000 +0000" channel="TRTTurk.tr@SD">
+    <title lang="tr">Beni Böyle Sev</title>
+    <desc lang="tr">Beni Böyle Sev... Genç yaşlarında, ilk görüşte birbirlerine âşık olan üniversite öğrencisi bir çiftin hikâyesi...</desc>
+    <category lang="tr">Dizi</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/64/150019824724e8805bd2.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/79/150019824723e8805bd2.jpg" />
+  </programme>
   <programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="TRTMuzik.tr@SD">
     <title lang="tr">Klarnetin Yıldızları</title>
     <desc lang="tr">Klarnetin usta isimleri Serkan Çağrı ve Hüsnü Şenlendirici, Anatolian Symphonic Project ve İstanbul Tarihi Türk Müziği Topluluğu Mehter Takımı&apos;nın katılımlarıyla gerçekleşen bir konserde buluşuyor.</desc>
     <category lang="tr">Müzik</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261215/46/220426544508e87fbbce.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261215/97/220426544507e87fbbce.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/84/150016906668e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/87/150016906667e87f6bcc.jpg" />
   </programme>
   <programme start="20261217200000 +0000" stop="20261217213000 +0000" channel="TV100.tr@SD">
     <title lang="tr">Arka Plan</title>
@@ -7278,7 +7283,7 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
     <title lang="tr">İplikten Kumaşa</title>
     <desc lang="tr">Pamuğun ve lifin tarladan toplanıp işlenmesinden başlayarak el tezgâhlarında ve fabrikalarda kumaşa dönüşme serüvenini, geleneksel dokuma tekniklerini ve tekstil kültürünüanlatan program.</desc>
     <category lang="tr">Yaşam</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/58/220449402599e8800bd0.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/62/150017266584e87fbbce.jpg" />
   </programme>
   <programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Sıfırın Altında Yaşam: İlk Alaskalılar</title>
@@ -7356,13 +7361,6 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
     <category lang="tr">Film</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261211/93/220421624280e8805bd2.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261211/12/220421623279e8805bd2.jpg" />
-  </programme>
-  <programme start="20261217203000 +0000" stop="20261217213000 +0000" channel="TRTTurk.tr@SD">
-    <title lang="tr">Alman Kuzusu</title>
-    <desc lang="tr">Jens henüz 3 yaşındayken, Çankırılı Şerife teyzeye emanet edilir. Büyüyüp Alman genç bir doktor olan Jens Glaser, ayrılan asistanı yerine onu büyüten Türk ailenin kızı olan Zeynep&apos;i alır. Dizi, Jens&apos;in Zeynep&apos;e ve ailesine yakınlaşabilmek için radikal bir karar alıp Musti&apos;ye dönüşmesi etrafında gelişen olayları konu alıyor.</desc>
-    <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/85/220442271957e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/11/220442271956e87f1bca.jpg" />
   </programme>
   <programme start="20261217203000 +0000" stop="20261217211500 +0000" channel="TRTAvaz.tr@SD">
     <title lang="tr">Sence Bilir Mi?</title>
@@ -7656,7 +7654,7 @@ Peygamber efendimiz nelerden yüce Allah&apos;a sığınırdı?</desc>
     <title lang="tr">Asvel - Dubai Basket</title>
     <desc lang="tr">Euroleague</desc>
     <category lang="tr">Spor</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/39/220429347133e87f6bcc.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/19/140016801583e87ecbc8.jpg" />
   </programme>
   <programme start="20261217213000 +0000" stop="20261217222500 +0000" channel="TRTBelgesel.tr@SD">
     <title lang="tr">Himalayaların Gökyüzü Irmağı</title>
@@ -7887,7 +7885,8 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
     <title lang="tr">Fenerbahçe Tarfin - Maccabi Tel Aviv</title>
     <desc lang="tr">Euroleague</desc>
     <category lang="tr">Spor</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/35/220432635899e8800bd0.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/97/150018471285e8800bd0.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/18/150018471284e8800bd0.jpg" />
   </programme>
   <programme start="20261217220000 +0000" stop="20261217223000 +0000" channel="TRTAvaz.tr@SD">
     <title lang="tr">Yesevi Sohbetleri</title>
@@ -7920,8 +7919,8 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
     <title lang="tr">Güneşli Günler</title>
     <desc lang="tr">Toroslarda keçi sürüleri ve kıl çadırlar arasında konargöçer bir hayat sürdüren Sarıkeçili Yörüğü ailenin yaşamı, Güneş&apos;in üniversite sınavında Türkiye birincisi olmasıyla değişiyor. Kızlarının hayallerini kendi hayalleri bilen aile, onun geleceği için yıllardır sürdürdükleri yaşamı geride bırakmayı göze alıyor. Eşyalarını kırmızı kamyonetlerine yükleyip umutla İstanbul&apos;a doğru yola çıkan aile, şehrin lüks bir apartmanında yaşayan akrabalarının kapısını çalıyor. Bu yolculuk yalnızca onların değil, karşılarına çıkacak insanların da hayatını değiştirecek yepyeni bir hikâyenin başlangıcı oluyor.</desc>
     <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/71/060019563202e87ecbc8.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/74/060019563201e87ecbc8.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/37/150017648604e87fbbce.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/67/150017648603e87fbbce.jpg" />
   </programme>
   <programme start="20261217221500 +0000" stop="20261217234500 +0000" channel="SinemaAile.tr@SD">
     <title lang="tr">Orman Dostları 1-2-3-4-5</title>
@@ -8586,12 +8585,12 @@ Gündem değiştirecek analizler, farklı bakış açıları, özgün değerlend
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/35/220427498476e87f6bcc.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/40/220427498475e87f6bcc.jpg" />
   </programme>
-  <programme start="20261218004000 +0000" stop="20261218014000 +0000" channel="TRTTurk.tr@SD">
+  <programme start="20261218004000 +0000" stop="20261218013500 +0000" channel="TRTTurk.tr@SD">
     <title lang="tr">İyi Bak Kendine</title>
     <desc lang="tr">Sağlıklı yaşam, hastalıklardan korunma, doğru beslenme ve uzman görüşleriyle sağlığınızı korumaya yönelik bilgiler hafta içi her gün TRT Türk ekranlarına geliyor.</desc>
     <category lang="tr">Yaşam</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/38/220442272989e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/38/220442272988e87f1bca.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/63/150019825748e8805bd2.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/77/150019825747e8805bd2.jpg" />
   </programme>
   <programme start="20261218004500 +0000" stop="20261218020000 +0000" channel="TRTSpor.tr@SD">
     <title lang="tr">Maç Özel</title>
@@ -8867,19 +8866,19 @@ Bu programda yok yok! En sıcak haberler, en ilginç olaylar, modadan estetiğe,
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/56/220435074824e87f6bcc.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/47/220435074823e87f6bcc.jpg" />
   </programme>
+  <programme start="20261218013500 +0000" stop="20261218020500 +0000" channel="TRTTurk.tr@SD">
+    <title lang="tr">Arabam Yerli</title>
+    <desc lang="tr">Türkiye&apos;nin yerli otomobili TOGG, Avrupa sokaklarında yol alıyor. Direksiyonda ünlü konuklar var; yolculuk boyunca eğlenceli sohbetler yapılıyor, şarkılar söyleniyor ve Avrupa&apos;nın farklı şehirlerinde keyifli anlar yaşanıyor. Arabam yerli, TRT Türk ekranlarında.</desc>
+    <category lang="tr">Gezi &amp; Seyahat</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/56/150019824732e8805bd2.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/11/150019824731e8805bd2.jpg" />
+  </programme>
   <programme start="20261218013500 +0000" stop="20261218021500 +0000" channel="DMAX.tr@SD">
     <title lang="tr">Alaska&apos;nın Mimarları</title>
     <desc lang="tr">Yaklaşmakta olan fırtına zamana karşı yarışan inşaat ekiplerinin işini daha da zorlaştırıyor. Rich, inşaatla ilgili hayati bir konuda istemediği bir karar almak zorunda kalıyor.</desc>
     <category lang="tr">Belgesel</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/93/220425583730e87f1bca.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/11/220425583729e87f1bca.jpg" />
-  </programme>
-  <programme start="20261218014000 +0000" stop="20261218020000 +0000" channel="TRTTurk.tr@SD">
-    <title lang="tr">Köy Havası</title>
-    <desc lang="tr">Köy yaşamı, gelenekler, tarım, hayvancılık ve Anadolu&apos;nun doğal güzellikleri TRT Türk ekranlarına taşınıyor.</desc>
-    <category lang="tr">Haber</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/43/220442272997e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/68/220442272996e87f1bca.jpg" />
   </programme>
   <programme start="20261218014000 +0000" stop="20261218022000 +0000" channel="TLC.tr@SD">
     <title lang="tr">Johnston Ailesi</title>
@@ -8975,8 +8974,8 @@ Bir yandan aşık olduğu Seyhan, bir yandan peşini bırakmayan ilk aşkı Ahse
     <title lang="tr">Atlanta Hawks - Denver Nuggets</title>
     <desc lang="tr">Nba</desc>
     <category lang="tr">Spor</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/24/220419146836e87f1bca.webp" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/91/220419146835e87f1bca.webp" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/42/150016871511e87f1bca.webp" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/48/150016871510e87f1bca.webp" />
   </programme>
   <programme start="20261218020000 +0000" stop="20261218025500 +0000" channel="TRTHaber.tr@SD">
     <title lang="tr">Haber 05</title>
@@ -9033,13 +9032,6 @@ Bu okulda Müdür Şerif Bey&apos;in meslek etiğine uymayan hareketleri ve öğ
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/42/220440611966e8800bd0.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/23/220440611965e8800bd0.jpg" />
   </programme>
-  <programme start="20261218020000 +0000" stop="20261218033000 +0000" channel="TRTTurk.tr@SD">
-    <title lang="tr">Seksenler</title>
-    <desc lang="tr">Seksenli yıllarda İstanbul&apos;un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
-    <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/39/220442272005e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/34/220442272004e87f1bca.jpg" />
-  </programme>
   <programme start="20261218020000 +0000" stop="20261218025700 +0000" channel="CNNTurk.tr@SD">
     <title lang="tr">Gece Görüşü</title>
     <desc lang="tr">Hande Fırat siyasetin gündemine damga vuran tüm gelişmeleri tartışmaya açıyor.
@@ -9069,6 +9061,13 @@ Gündem değiştirecek analizler, farklı bakış açıları, özgün değerlend
     <category lang="tr">Haber</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/88/220419229725e8800bd0.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/84/220419229724e8800bd0.jpg" />
+  </programme>
+  <programme start="20261218020500 +0000" stop="20261218033000 +0000" channel="TRTTurk.tr@SD">
+    <title lang="tr">Seksenler</title>
+    <desc lang="tr">Seksenli yıllarda İstanbul&apos;un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
+    <category lang="tr">Dizi</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/77/150019825740e8805bd2.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/9/150019825739e8805bd2.jpg" />
   </programme>
   <programme start="20261218021500 +0000" stop="20261218030500 +0000" channel="TRTBelgesel.tr@SD">
     <title lang="tr">Anadolu İnsanı</title>
@@ -9572,12 +9571,12 @@ Vahşi Slovakya filmi, bu oldukça küçük ülkenin en önemli yaban hayatı no
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/85/220417976577e87f6bcc.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/41/220417976576e87f6bcc.jpg" />
   </programme>
-  <programme start="20261218034500 +0000" stop="20261218035500 +0000" channel="TRTTurk.tr@SD">
+  <programme start="20261218034500 +0000" stop="20261218040000 +0000" channel="TRTTurk.tr@SD">
     <title lang="tr">Zuhurat</title>
     <desc lang="tr">Ahlak, maneviyat, hoşgörü ve erdem gibi insani değerler, hikâyeler ve metaforlar eşliğinde Ahmet Murat Özel&apos;in anlatımıyla ekrana geliyor.</desc>
     <category lang="tr">Kültür &amp; Sanat</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/16/220442273021e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/32/220442273020e87f1bca.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/47/150019825756e8805bd2.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/74/150019825755e8805bd2.jpg" />
   </programme>
   <programme start="20261218034500 +0000" stop="20261218043000 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Kuzeyin Kahramanları</title>
@@ -9628,13 +9627,6 @@ Piyasalarda bugün ne oldu, şu an ne oluyor, gelecekte ne olabilir? Tüm bu sor
     <category lang="tr">Çocuk</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/84/220435061328e87f6bcc.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/7/220435061327e87f6bcc.jpg" />
-  </programme>
-  <programme start="20261218035500 +0000" stop="20261218040000 +0000" channel="TRTTurk.tr@SD">
-    <title lang="tr">İstiklal Marşı Çocuk</title>
-    <desc lang="tr">İstiklal Marşı</desc>
-    <category lang="tr">Tören</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/68/220442273029e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/81/220442273028e87f1bca.jpg" />
   </programme>
   <programme start="20261218035500 +0000" stop="20261218040000 +0000" channel="AHaber.tr@SD">
     <title lang="tr">Hava Durumu</title>
@@ -10289,14 +10281,14 @@ seçilen mekânların kendi diliyle anlattığı hikâyeleri ekrana taşıyacak.
   </programme>
   <programme start="20261218053000 +0000" stop="20261218070000 +0000" channel="ATV.tr@SD">
     <title lang="tr">Nihat Hatipoğlu Sorularınızı Cevaplıyor</title>
-    <desc lang="tr">Nihat Hatipoğlu, İslam dini ile ilgili kafa karıştıran konular hakkında yorumlar yapıyor ve vatandaşların sorularını yanıtlıyor. Programda her hafta farklı bir konu ele alınıyor. Bu haftanın konuları şöyle: 
+    <desc lang="tr">Bu haftaki programda şu sorular üzerinde duruluyor:
 
-Mehir nedir? 
-Mehir miktarı neye göre belirlenmelidir?
-Mehir belirlenmeyen nikah geçersiz mi sayılır?</desc>
+Yüce Allah&apos;ın esmaları nasıl ve ne zaman okunmalı?
+Kaza ve belalardan korunmaya vesile olan esma hangisidir?
+Yüce Allah&apos;ın isimlerini okurken nelere dikkat etmeliyiz?</desc>
     <category lang="tr">Dini</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/72/220421185923e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/76/220421185922e87f1bca.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/32/140017616438e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/27/140017616437e87f6bcc.jpg" />
   </programme>
   <programme start="20261218053000 +0000" stop="20261218074500 +0000" channel="SinemaAile.tr@SD">
     <title lang="tr">Örümcek-adam: Örümcek Evreninde</title>
@@ -11662,10 +11654,10 @@ Günün flaş gelişmeleri, son dakika haberleri ve canlı bağlantılar Gün Or
   </programme>
   <programme start="20261218093000 +0000" stop="20261218100000 +0000" channel="BloombergHT.tr@SD">
     <title lang="tr">Reklam Arkası</title>
-    <desc lang="tr">Yeni başlayan ve ses getiren reklam kampanyaları, bu kampanyaların yaratım ve yapım süreçleri, reklamın nerede, ne zaman ve ne kadar yayınlanacağına dair oluşturulan stratejiler bu programda.</desc>
+    <desc lang="tr">Reklamarkası&apos;nda bu hafta, İzmir&apos;in yaratıcı potansiyeli ve Bumerang Reklam Ödülleri konuşuluyor. Tankut Merter soruyor, İzmir Ticaret Odası Meclis Üyesi Turusan Çiner, Reklamcılık Vakfı Başkanı Zeynep Bortaçina Yener ve İzmir Reklamcılar Derneği Başkanı Can Zibil yanıtlıyor.</desc>
     <category lang="tr">Yaşam</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/30/220427501596e87f6bcc.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/8/220427501595e87f6bcc.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/97/140015855298e87fbbce.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/30/140015855297e87fbbce.jpg" />
   </programme>
   <programme start="20261218093000 +0000" stop="20261218100000 +0000" channel="Ekoturk.tr@SD">
     <title lang="tr">360 Derece</title>
@@ -11683,10 +11675,10 @@ Günün flaş gelişmeleri, son dakika haberleri ve canlı bağlantılar Gün Or
   </programme>
   <programme start="20261218093000 +0000" stop="20261218120000 +0000" channel="ShowTV.tr@SD">
     <title lang="tr">Gelin Evi</title>
-    <desc lang="tr">Birbirinden iddialı ve hamarat 5 gelinin kıyasıya yarıştığı, ev dekorasyonundan misafirperverliğe, sofra sunumundan çeyize kadar farklı alanların değerlendirildiği yarışmada her hafta haftanın birincisine büyük ödül veriliyor.</desc>
+    <desc lang="tr">Birbirinden iddialı ve hamarat 5 gelinin kıyasıya yarıştığı, ev dekorasyonundan misafirperverliğe, sofra sunumundan çeyize kadar farklı alanların değerlendirildiği yarışmada her hafta haftanın birincisine büyük ödül veriliyor. Bu gün Melek Piral&apos;ın evine konuk olunuyor. Terzi olan ev sahibi gelinimiz, ikram sunumunda kullandığı, SHOW TV logosu şeklindeki el emeği supla sürpriziyle haftaya damgasını vuruyor.</desc>
     <category lang="tr">Yaşam</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/8/220417590669e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/90/220417590668e87f1bca.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/10/150017895534e87f1bca.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/16/150017895533e87f1bca.jpg" />
   </programme>
   <programme start="20261218093000 +0000" stop="20261218111500 +0000" channel="SinemaAile.tr@SD">
     <title lang="tr">Lino</title>
@@ -12110,7 +12102,8 @@ Her zaman macera arayan Belle ve Sebastian, ne olursa olsun herkesin yardımına
     <title lang="tr">Semavi Hisler</title>
     <desc lang="tr">TRT İstanbul Radyosu ney sanatçımız Furkan Necipoğlu ve ona eşlik eden saz sanatçılarıyla tasavvuf musikisinin seçkin eserleri ekranda...</desc>
     <category lang="tr">Müzik</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/39/220437996322e87fbbce.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/75/150016906676e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/36/150016906675e87f6bcc.jpg" />
   </programme>
   <programme start="20261218104500 +0000" stop="20261218123000 +0000" channel="SinemaTV.tr@SD">
     <title lang="tr">Count Me In</title>
@@ -12384,10 +12377,11 @@ Borsa, döviz, faiz oranları ve dünya borsalarındaki hareketlilikle ilgili en
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261215/31/220429393522e87f1bca.jpg" />
   </programme>
   <programme start="20261218111500 +0000" stop="20261218143000 +0000" channel="TRT1.tr@SD">
-    <title lang="tr">Dizi</title>
+    <title lang="tr">Güneşli Günler</title>
+    <desc lang="tr">Toroslarda keçi sürüleri ve kıl çadırlar arasında konargöçer bir hayat sürdüren Sarıkeçili Yörüğü ailenin yaşamı, Güneş&apos;in üniversite sınavında Türkiye birincisi olmasıyla değişiyor. Kızlarının hayallerini kendi hayalleri bilen aile, onun geleceği için yıllardır sürdürdükleri yaşamı geride bırakmayı göze alıyor. Eşyalarını kırmızı kamyonetlerine yükleyip umutla İstanbul&apos;a doğru yola çıkan aile, şehrin lüks bir apartmanında yaşayan akrabalarının kapısını çalıyor. Bu yolculuk yalnızca onların değil, karşılarına çıkacak insanların da hayatını değiştirecek yepyeni bir hikâyenin başlangıcı oluyor.</desc>
     <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/1/220430616403e87ecbc8.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/81/220430616402e87ecbc8.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/33/170017828677e87f1bca.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/56/170017828676e87f1bca.jpg" />
   </programme>
   <programme start="20261218111500 +0000" stop="20261218131500 +0000" channel="SinemaAile.tr@SD">
     <title lang="tr">Angry Birds Filmi 2</title>
@@ -13137,10 +13131,10 @@ Piyasalarda bugün ne oldu, şu an ne oluyor, gelecekte ne olabilir? Tüm bu sor
   </programme>
   <programme start="20261218131500 +0000" stop="20261218152500 +0000" channel="ShowTV.tr@SD">
     <title lang="tr">Menekşe</title>
-    <desc lang="tr">Dağ evinde yaşanan korkunç gecenin ardından polise teslim edilen Menekşe, karakolda nezarethaneye kapatılırken Murat, Hamza’nın karavanında bulduğu deliller ve bıçak sayesinde o gece dağ evinde başka birinin de olduğunu anlar. Çiftlikte ise Rüksan, Menekşe’yi suçlu çıkarmak ve oğlundan tamamen koparmak için planlarını devreye sokarken; kasabada Aras ile Zeynep’in kaderi, Fatih’in kurduğu evlilik baskısı ve yapılan ani nişan hamleleriyle çıkmaza girer.</desc>
+    <desc lang="tr">Dağ evinde yaşanan olayların ardından karakolda nezarethanede tutulan Menekşe, Murat ile yüzleşirken Murat ona inanmakta güçlük çeker ve ikili arasındaki uçurum daha da derinleşir. Konakta ise Rüksan, Menekşe&apos;yi suçlu çıkarmak için bıçağı saklayıp planlar yaparken; Derya, Murat ve Menekşe&apos;yi ayırmak için fitne ateşini körüklemeye devam eder.</desc>
     <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/17/220420099871e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/27/220420099870e87f1bca.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/10/150017895542e87f1bca.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/15/150017895541e87f1bca.jpg" />
   </programme>
   <programme start="20261218131500 +0000" stop="20261218150000 +0000" channel="SinemaAile.tr@SD">
     <title lang="tr">Kral Ve Ben</title>
@@ -14503,8 +14497,8 @@ Yarışmacılar, 3 milyon TL&apos;lik büyük ödüle ulaşmak için genel kült
 
 Hababam Sınıfı yeni muavine pabuç bırakmamaya kararlıdır. Mahmut Hoca, cezaları ile Hababamı dize getirmeye çalışırken insanlığı ile de onlara büyük yardımlarda bulunacaktır. Ancak Hababam Sınıfı&apos;nın gözlerini intikam hırsı bürümüştür.</desc>
     <category lang="tr">Film</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/27/075311874292e87ecbc8.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/77/075311874291e87ecbc8.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/83/150016512499e87fbbce.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/41/150016512498e87fbbce.jpg" />
   </programme>
   <programme start="20261218170000 +0000" stop="20261218194500 +0000" channel="NOWTV.tr@SD">
     <title lang="tr">Ömür Usta</title>
@@ -14515,10 +14509,10 @@ Hababam Sınıfı yeni muavine pabuç bırakmamaya kararlıdır. Mahmut Hoca, ce
   </programme>
   <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="BloombergHT.tr@SD">
     <title lang="tr">Aslı Şafak&apos;la İşin Aslı</title>
-    <desc lang="tr">Eğlence ve sanat dünyasının tanınmış isimlerini programında ağırlayan Aslı Şafak, kendine has üslubu ve keyifli sorularıyla işin aslını konuşuyor.</desc>
+    <desc lang="tr">Eğlence ve sanat dünyasının tanınmış isimlerini programında ağırlayan Aslı Şafak, kendine has üslubu ve keyifli sorularıyla işin aslını konuşuyor. Aslı Şafak, yeni bölümünde Oyuncu Sermin Hürmeriç&apos;i konuk ediyor.</desc>
     <category lang="tr">Yaşam</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/91/220427504684e87f6bcc.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/79/220427504683e87f6bcc.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/56/140015855306e87fbbce.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/35/140015855305e87fbbce.jpg" />
   </programme>
   <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="Ekoturk.tr@SD">
     <title lang="tr">Kaptan Köşkü</title>
@@ -14536,10 +14530,10 @@ Hababam Sınıfı yeni muavine pabuç bırakmamaya kararlıdır. Mahmut Hoca, ce
   </programme>
   <programme start="20261218170000 +0000" stop="20261218194000 +0000" channel="ATV.tr@SD">
     <title lang="tr">Dayı: Bir Adamın Hikayesi</title>
-    <desc lang="tr">Cesareti, merhameti ve adalet duygusu daha küçük yaştayken içine yerleşmiş olan Cevahir, köydeki haylazlıklarından bıkmış olan ailesi tarafından çalışması için İstanbul&apos;da kahvecilik yapan köylüleri Seyfi&apos;nin yanına gönderilir. Bununla birlikte kendisinin, olaylar silsilesiyle kabadayılar alemine girişi ve zirveye yükseliş hikayesi başlar.</desc>
+    <desc lang="tr">Henüz çocukken bile merhameti ve adalet duygusu var olan Cevahir&apos;in haylazlıklarından bıkan ailesi onu köyden İstanbul&apos;da çalışmaya gönderir. İstanbul&apos;a gelince memleketlisi Seyfi&apos;nin kahvehanesinde çalışmaya başlayan çocuk, zamanla kabadayılar alemine girer.</desc>
     <category lang="tr">Film</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261215/67/220423794055e8805bd2.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261215/24/220423794054e8805bd2.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/86/140017616446e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/40/140017616445e87f6bcc.jpg" />
   </programme>
   <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="SinemaAksiyon.tr@SD">
     <title lang="tr">Kod Adı: Ressam</title>
@@ -14552,8 +14546,8 @@ Hababam Sınıfı yeni muavine pabuç bırakmamaya kararlıdır. Mahmut Hoca, ce
     <title lang="tr">Kızılcık Şerbeti</title>
     <desc lang="tr">İdil&apos;in eski eşinin, Kıvılcım&apos;ın evine yaptığı baskın, Ömer&apos;in müdahalesiyle büyümeden son bulur. Asil&apos;in, Nursema&apos;ya yaptığı evlilik teklifini yüzükle Abdullah&apos;a kanıtlayan Salkım&apos;ın hamlesi sonuçsuz kalır. Babasının desteğini arkasına alan Nursema, Salkım&apos;a meydan okuyup yüzüğü Asil&apos;e geri verir. Doktorundan acil ameliyat olması gerektiğini öğrenen Abdullah, operasyon öncesi işlerini yoluna koymak ister. Bu hayati sırrı yalnızca Nursema ile paylaşan Abdullah, aldığı ağır haberin gölgesinde tüm dengeleri yeniden kurmaya çalışır. Asude&apos;nin baskısıyla platformdan istifa eden Asil, Nursema&apos;nın kendisini reddetmesiyle radikal bir karar alır.</desc>
     <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/0/220420099877e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/40/220420099876e87f1bca.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/90/150017896550e87f1bca.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/79/150017896549e87f1bca.jpg" />
   </programme>
   <programme start="20261218170000 +0000" stop="20261218211500 +0000" channel="TV8.tr@SD">
     <title lang="tr">MasterChef Türkiye</title>
@@ -14564,10 +14558,10 @@ Hababam Sınıfı yeni muavine pabuç bırakmamaya kararlıdır. Mahmut Hoca, ce
   </programme>
   <programme start="20261218170000 +0000" stop="20261218211500 +0000" channel="TRT1.tr@SD">
     <title lang="tr">Taşacak Bu Deniz</title>
-    <desc lang="tr">İki düşman aile, Furtunalılar ve Koçarililerin bitmek bilmeyen savaşı yıllardır sürüp gitmektedir. Geçmişte çok büyük bir sevda yaşayan Adil Koçari ile Esme Furtuna kan hakkı yüzünden karşı karşıya gelirler, Esme Adil&apos;i vurur. Aralarındaki tüm düşmanlığa rağmen Adil Koçari Esme Furtuna&apos;yı ele vermez ve ben kendimi vurdum der. Tam o sırada çok uzaklardan gelen Yunan bir Doktor Adil&apos;in hayatını kurtarır. Yunanlı bir anne ve İstanbul Rum&apos;u bir babanın kızı olan bu kız büyük bir sırrın peşine düşüp Trabzon&apos;a gelmiştir.</desc>
+    <desc lang="tr">Koçari&apos;de kemençeler çalınır, horonlar tepilir. Ölümüne ağladıkları reislerine kavuşan Koçariler, Adil&apos;in dönüşünü coşkuyla kutlar. Köy meydanında şenlik, Koçari Konağı&apos;nda ise tatlı bir telaş vardır. Esme iki bavul hazırlamış, Adil&apos;i kaçırmaya karar vermiştir. Yirmi yılın ardından baş başa kalacakları iki gün, bir de Esme&apos;nin henüz Adil&apos;e açamadığı bir hayali vardır. Eleni&apos;ye bir kardeş vermek Fadime&apos;yle İso&apos;nun cephesinde ise işler karışır. Sabah tek celsede boşanan iki sevdalı, akşamına karı koca rolü oynamak zorunda kalır.</desc>
     <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/66/220422766022e87f6bcc.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/24/220422766021e87f6bcc.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/13/150017648610e87fbbce.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/80/150017648609e87fbbce.jpg" />
   </programme>
   <programme start="20261218170000 +0000" stop="20261218220000 +0000" channel="DreamTurk.tr@SD">
     <title lang="tr">Dream Türk En İyiler</title>
@@ -14700,7 +14694,8 @@ Her zaman macera arayan Belle ve Sebastian, ne olursa olsun herkesin yardımına
     <title lang="tr">Anadolu Efes - Olimpia Milano</title>
     <desc lang="tr">Euroleague 18. Hafta Maçı</desc>
     <category lang="tr">Spor</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/24/220432639118e8800bd0.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/96/150018472293e8800bd0.webp" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/68/150018472292e8800bd0.webp" />
   </programme>
   <programme start="20261218173000 +0000" stop="20261218180000 +0000" channel="TRTAvaz.tr@SD">
     <title lang="tr">Macar Bozkırından Anadolu&apos;ya</title>
@@ -15104,10 +15099,11 @@ Borsa, döviz, faiz oranları ve dünya borsalarındaki hareketlilikle ilgili en
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261212/41/220440626453e8800bd0.jpg" />
   </programme>
   <programme start="20261218193000 +0000" stop="20261218213000 +0000" channel="SSport.tr@SD">
-    <title lang="tr">Kızılyıldız - Beşiktaş Fuzul</title>
+    <title lang="tr">Kızılyıldız - BJK Fuzul</title>
     <desc lang="tr">Euroleague 18. Hafta Maçı</desc>
     <category lang="tr">Spor</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/97/220429350239e87f6bcc.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/51/150016871518e87f1bca.webp" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/3/150016871517e87f1bca.webp" />
   </programme>
   <programme start="20261218193000 +0000" stop="20261218195000 +0000" channel="ANews.tr@SD">
     <title lang="tr">Newsroom</title>
@@ -15139,10 +15135,10 @@ Borsa, döviz, faiz oranları ve dünya borsalarındaki hareketlilikle ilgili en
   </programme>
   <programme start="20261218194000 +0000" stop="20261218222000 +0000" channel="ATV.tr@SD">
     <title lang="tr">Dayı: Bir Adamın Hikayesi</title>
-    <desc lang="tr">Cesareti, merhameti ve adalet duygusu daha küçük yaştayken içine yerleşmiş olan Cevahir, köydeki haylazlıklarından bıkmış olan ailesi tarafından çalışması için İstanbul&apos;da kahvecilik yapan köylüleri Seyfi&apos;nin yanına gönderilir. Bununla birlikte kendisinin, olaylar silsilesiyle kabadayılar alemine girişi ve zirveye yükseliş hikayesi başlar.</desc>
+    <desc lang="tr">Henüz çocukken bile merhameti ve adalet duygusu var olan Cevahir&apos;in haylazlıklarından bıkan ailesi onu köyden İstanbul&apos;da çalışmaya gönderir. İstanbul&apos;a gelince memleketlisi Seyfi&apos;nin kahvehanesinde çalışmaya başlayan çocuk, zamanla kabadayılar alemine girer.</desc>
     <category lang="tr">Film</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261215/41/220423794063e8805bd2.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261215/3/220423794062e8805bd2.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/63/140017616454e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/4/140017616453e87f6bcc.jpg" />
   </programme>
   <programme start="20261218194500 +0000" stop="20261218220000 +0000" channel="tvplus-2">
     <title lang="tr">Adanalı</title>
@@ -15163,14 +15159,16 @@ Maraz Ali ise İstanbul’un en büyük suç çetesinin lideridir. Dışarıdan 
   <programme start="20261218194500 +0000" stop="20261218204500 +0000" channel="TRTMuzik.tr@SD">
     <title lang="tr">Yavuz Bingöl İle Akustik</title>
     <desc lang="tr">Yavuz Bingöl&apos;ün sunumuyla hazırlanan programda, konuk sanatçılar eşliğinde en sevilen şarkılar ve ezgiler icra ediliyor. Programda, ayrıca müzikle ilgilenen çocuklar da sohbetleri ve enstrüman icralarıyla programın konukları arasında yer alıyor.</desc>
-    <category lang="tr">Diğer</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/9/220437998415e87fbbce.jpg" />
+    <category lang="tr">Müzik</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/14/150016906684e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/39/150016906683e87f6bcc.jpg" />
   </programme>
   <programme start="20261218194500 +0000" stop="20261218214500 +0000" channel="SSport2.tr@SD">
     <title lang="tr">Lecce - Inter</title>
     <desc lang="tr">İtalya Serie A 16. Hafta Maçı</desc>
     <category lang="tr">Spor</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/66/220432639145e8800bd0.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/25/150018472300e8800bd0.webp" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/43/150018472299e8800bd0.webp" />
   </programme>
   <programme start="20261218194500 +0000" stop="20261218200000 +0000" channel="TRTAvaz.tr@SD">
     <title lang="tr">Bir Adım Bin Avaz</title>
@@ -15410,8 +15408,9 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
   <programme start="20261218204500 +0000" stop="20261218220000 +0000" channel="TRTMuzik.tr@SD">
     <title lang="tr">21. Mistik Müzik Festivali</title>
     <desc lang="tr">21. Mistik Müzik Festivaliyle ruhun müziğine yolculuk.</desc>
-    <category lang="tr">Diğer</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/6/220437998420e87fbbce.jpg" />
+    <category lang="tr">Müzik</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/80/150016906692e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/6/150016906691e87f6bcc.jpg" />
   </programme>
   <programme start="20261218204500 +0000" stop="20261218230000 +0000" channel="AHaber.tr@SD">
     <title lang="tr">Gece Ajansı</title>
@@ -15569,11 +15568,11 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/79/220422384664e87ecbc8.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/70/220422384663e87ecbc8.jpg" />
   </programme>
-  <programme start="20261218211500 +0000" stop="20261218233500 +0000" channel="TRT1.tr@SD">
+  <programme start="20261218211500 +0000" stop="20261218234500 +0000" channel="TRT1.tr@SD">
     <title lang="tr">Dizi</title>
     <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/50/220430619475e87ecbc8.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/80/220430618474e87ecbc8.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/84/170017828693e87f1bca.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/39/170017828692e87f1bca.jpg" />
   </programme>
   <programme start="20261218211500 +0000" stop="20261218231500 +0000" channel="Sinema1001.tr@SD">
     <title lang="tr">28 Gün Sonra</title>
@@ -16261,15 +16260,6 @@ Teknolojinin sanata yansımalarından, dünyadaki kültürel gelişmelere, yeni 
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/27/220425642564e8805bd2.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/81/220425642563e8805bd2.jpg" />
   </programme>
-  <programme start="20261218233500 +0000" stop="20261219002500 +0000" channel="TRT1.tr@SD">
-    <title lang="tr">Seksenler</title>
-    <desc lang="tr">Klasik bir Türk ailesinin yaşamını konu alan eğlenceli bir dönem sit-com&apos;u... Sosyal hayattaki değişim, hayatımıza giren yeniliklerin bizleri nasıl etkilediği gözler önüne seriliyor. Seksenler dizisi bize kaybettiğimiz insani değerleri yeni nesillere tekrar kazandırmak amacıyla geçmişe yapılmış eğlenceli bir yolculuk... 
-
-Çocuklar; sobayı, merdaneli makineyi, pul yapıştırıp yolladığımız mektupları, anket defterlerini, siyah önlükleri, kolalı yakaları, sokaklarda koşturarak sürdüğümüz telli arabaları, misket dolu torbaları ilk defa bu dizide görecek.</desc>
-    <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/27/220420340237e8805bd2.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/64/220420340236e8805bd2.jpg" />
-  </programme>
   <programme start="20261218234000 +0000" stop="20261219000500 +0000" channel="BloombergHT.tr@SD">
     <title lang="tr">Reklam Arkası</title>
     <desc lang="tr">Yeni başlayan ve ses getiren reklam kampanyaları, bu kampanyaların yaratım ve yapım süreçleri, reklamın nerede, ne zaman ve ne kadar yayınlanacağına dair oluşturulan stratejiler bu programda.</desc>
@@ -16297,6 +16287,15 @@ Teknolojinin sanata yansımalarından, dünyadaki kültürel gelişmelere, yeni 
     <category lang="tr">Dizi</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/88/220422692843e8800bd0.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/39/220422692842e8800bd0.jpg" />
+  </programme>
+  <programme start="20261218234500 +0000" stop="20261219002500 +0000" channel="TRT1.tr@SD">
+    <title lang="tr">Seksenler</title>
+    <desc lang="tr">Klasik bir Türk ailesinin yaşamını konu alan eğlenceli bir dönem sit-com&apos;u... Sosyal hayattaki değişim, hayatımıza giren yeniliklerin bizleri nasıl etkilediği gözler önüne seriliyor. Seksenler dizisi bize kaybettiğimiz insani değerleri yeni nesillere tekrar kazandırmak amacıyla geçmişe yapılmış eğlenceli bir yolculuk... 
+
+Çocuklar; sobayı, merdaneli makineyi, pul yapıştırıp yolladığımız mektupları, anket defterlerini, siyah önlükleri, kolalı yakaları, sokaklarda koşturarak sürdüğümüz telli arabaları, misket dolu torbaları ilk defa bu dizide görecek.</desc>
+    <category lang="tr">Dizi</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/69/170017829701e87f1bca.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/29/170017829700e87f1bca.jpg" />
   </programme>
   <programme start="20261218234500 +0000" stop="20261219014500 +0000" channel="SinemaAile.tr@SD">
     <title lang="tr">Heidi</title>
@@ -16492,10 +16491,11 @@ Teknolojinin sanata yansımalarından, dünyadaki kültürel gelişmelere, yeni 
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/67/220433566824e87f1bca.jpg" />
   </programme>
   <programme start="20261219002500 +0000" stop="20261219025000 +0000" channel="TRT1.tr@SD">
-    <title lang="tr">Dizi</title>
+    <title lang="tr">Taşacak Bu Deniz</title>
+    <desc lang="tr">İki düşman aile, Furtunalılar ve Koçarililerin bitmek bilmeyen savaşı yıllardır sürüp gitmektedir. Geçmişte çok büyük bir sevda yaşayan Adil Koçari ile Esme Furtuna kan hakkı yüzünden karşı karşıya gelirler, Esme Adil&apos;i vurur. Aralarındaki tüm düşmanlığa rağmen Adil Koçari Esme Furtuna&apos;yı ele vermez ve ben kendimi vurdum der. Tam o sırada çok uzaklardan gelen Yunan bir Doktor Adil&apos;in hayatını kurtarır. Yunanlı bir anne ve İstanbul Rum&apos;u bir babanın kızı olan bu kız büyük bir sırrın peşine düşüp Trabzon&apos;a gelmiştir.</desc>
     <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/31/220430617411e87ecbc8.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261214/29/220430617410e87ecbc8.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/0/170017828685e87f1bca.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/13/170017828684e87f1bca.jpg" />
   </programme>
   <programme start="20261219003000 +0000" stop="20261219005500 +0000" channel="NTV.tr@SD">
     <title lang="tr">Seda Öğretir İle Zincirleme Reaksiyon</title>
@@ -22262,11 +22262,11 @@ Sektörlerdeki yeni teknikler ve merak edilen detaylar profesyonel bir bakış a
   </programme>
   <programme start="20261219170000 +0000" stop="20261219211500 +0000" channel="TRT1.tr@SD">
     <title lang="tr">Gönül Dağı</title>
-    <desc lang="tr">Zaman su gibi akıp geçmiş, Gedelli&apos;de çok şey değişmiştir ancak kasabanın canlılığı, renkleri ve samimi bozkır havası hep aynı kalmıştır Anadolu bozkırındaki kasabada geleneklerini, göreneklerini hiç unutmayan, artık hafızalardan silinmeye başlayan değerlerimizi yaşamlarının felsefesi yapan sıcak, samimi, sevecen insanlar, şükrederek hayata tutunmakta, Gönül Dağı&apos;nın kıyısında gönüllerinden geçtiği gibi yaşamaktadır.
-Hayallerinin peşinden koşarak birçok başarılı icada imza atan amcaoğullarının kurduğu TVR Havacılık ve Teknoloji&apos;nin patronu aradan geçen 11 yılın ardından değişmiştir.</desc>
+    <desc lang="tr">Amcaoğulları Ramazan ve Veysel&apos;le birlikte hayallerinin peşinden giderek umutlarını gerçeğe dönüştürüp mucizelere imza atan Taner ve Amcaoğulları, yine günün kazananı oluyor. Dürüstlük, iyilik, güzellik kazanıyor. Sahtekârlar, düzenbazlar, dolandırıcılar cezalarını aldi TVR, bu bölümde gerçek sahiplerine Taner ve Kaya ailesine geçiyor Kaya ailesi bu güzel haberi alınca mutluluktan havalara uçuyor.
+Taner, bu güzel olayı güzel bir açılışla taçlandırmak istiyor. Ailesini bir yemekte toplayıp herkesin hakkını herkese veriyor ve imzaları alıyor. Kaya ailesinde her zaman olduğu gibi hiçbir kimsenin hakkı yenmiyor, sevgi, birlik, beraberlik ve dayanışma galip geliyor.</desc>
     <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/72/220420341282e8805bd2.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261213/17/220420341281e8805bd2.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/85/170017829709e87f1bca.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/19/170017829708e87f1bca.jpg" />
   </programme>
   <programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="UlkeTV.tr@SD">
     <title lang="tr">En İyisi Gezmek</title>
@@ -39212,7 +39212,8 @@ Sultan Mehmed&apos;in aklında bir düş vardır: Konstantiniyye&apos;yi fethetm
     <title lang="tr">Gümrük Kontrol: Almanya</title>
     <desc lang="tr">Federal polis firar etmeye çalışan bir sürücüyü Brandenburg&apos;da durdurur. Vietnam&apos;dan gelen bir yolcu Frankfurt Havaalanı&apos;nda dikkatleri üzerine çeker.</desc>
     <category lang="tr">Belgesel</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/12/150041090541e87fbbce.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/18/160020958182e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/93/160020958181e87ecbc8.jpg" />
   </programme>
   <programme start="20261222174500 +0000" stop="20261222200000 +0000" channel="TRTHaber.tr@SD">
     <title lang="tr">Birinci Sayfa</title>
@@ -39387,7 +39388,8 @@ Borsa, döviz, faiz oranları ve dünya borsalarındaki hareketlilikle ilgili en
     <title lang="tr">İçimdeki Canavarlar</title>
     <desc lang="tr">Salgınların daha hızlı yayıldığı ve parazitlerin daha dirençli olduğu kırılgan bir dünyada insan vücudu için çok daha tehlikeli tehditler kol gezer.</desc>
     <category lang="tr">Belgesel</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/5/150041091554e87fbbce.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/99/160020958188e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/3/160020958187e87ecbc8.jpg" />
   </programme>
   <programme start="20261222195000 +0000" stop="20261222201300 +0000" channel="DiscoveryChannel.tr@SD">
     <title lang="tr">Suçüstü</title>
@@ -39614,6 +39616,8 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
     <title lang="tr">American Chopper</title>
     <desc lang="tr">Eşsiz sipariş motosikletler üreten baba ve oğul Paul Tetul ile Orange County Choppers ekibinin bağırıp çağırmalarına ve zafer naralarına tanık olacaksınız.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/26/150026178991e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/46/150026178990e87f6bcc.jpg" />
   </programme>
   <programme start="20261222213000 +0000" stop="20261223000000 +0000" channel="TGRTHaber.tr@SD">
     <title lang="tr">Fatih Atik ile Gündem Özel</title>
@@ -39631,6 +39635,8 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
     <title lang="tr">Amerika Kerestecileri</title>
     <desc lang="tr">Ağaç kesimin en ideal mevsimi, donma beklentisini de beraberinde getiriyor. Acımasız soğuk hem ekipmanda hem de duygularda soruna neden olmaya başlıyor.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/43/160020959194e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/43/160020958193e87ecbc8.jpg" />
   </programme>
   <programme start="20261222214500 +0000" stop="20261222224000 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Uçak Kazası Raporu</title>
@@ -39677,6 +39683,8 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
     <title lang="tr">Altın Peşinde</title>
     <desc lang="tr">Parker ve Tony&apos;nin koyduğu 13.000 ons altın hedefiyle yarış kızışırken eski defterler açılır. Sağlık sorunları yaşayan Rick&apos;in akıbeti belirsizdir.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/46/150026178999e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/55/150026178998e87f6bcc.jpg" />
   </programme>
   <programme start="20261222221500 +0000" stop="20261223010000 +0000" channel="Kanal7.tr@SD">
     <title lang="tr">Can Yoldaşım</title>
@@ -39713,11 +39721,15 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
     <title lang="tr">911: Arayan Katil miydi?</title>
     <desc lang="tr">Bir çift, arkadaşlarını vurulmuş halde ölü bulur ve 911&apos;i arar.  Dost görünenler aslında düşman mıydı? Polis bir dizi yalanı gün yüzüne çıkarır.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/72/170026700464e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/18/170026700463e87ecbc8.jpg" />
   </programme>
   <programme start="20261222223000 +0000" stop="20261222232000 +0000" channel="DMAX.tr@SD">
     <title lang="tr">Gümrük Kontrol: Almanya</title>
     <desc lang="tr">Federal polis firar etmeye çalışan bir sürücüyü Brandenburg&apos;da durdurur. Vietnam&apos;dan gelen bir yolcu Frankfurt Havaalanı&apos;nda dikkatleri üzerine çeker.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/9/160020959202e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/53/160020959201e87ecbc8.jpg" />
   </programme>
   <programme start="20261222223500 +0000" stop="20261222225500 +0000" channel="NTV.tr@SD">
     <title lang="tr">Gece Gündüz</title>
@@ -39785,11 +39797,15 @@ Teknolojinin sanata yansımalarından, dünyadaki kültürel gelişmelere, yeni 
     <title lang="tr">Müzedeki Gizem</title>
     <desc lang="tr">Don Wildman Vahşi Batı&apos;nın en ünlü göstericisinin cenazesini, tuhaf bir fosili ve Kuzey Kutbuna yapılan ölümcül bir yolculuğu inceliyor.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/50/160020959210e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/82/160020959209e87ecbc8.jpg" />
   </programme>
   <programme start="20261222232500 +0000" stop="20261223001000 +0000" channel="TLC.tr@SD">
     <title lang="tr">Paula Zahn İle Cinayet Dosyası</title>
     <desc lang="tr">Üniversiteli bir genç kız ortadan kaybolunca ailesi onu bulmak için umutsuz bir araştırma başlatır. Keşfettikleri şey hayatlarını sonsuza dek değiştirecektir.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/80/170026701472e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/51/170026701471e87ecbc8.jpg" />
   </programme>
   <programme start="20261222232500 +0000" stop="20261223001000 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Kaçakçıların Peşinde: Büyük Baskın</title>
@@ -39817,6 +39833,8 @@ Teknolojinin sanata yansımalarından, dünyadaki kültürel gelişmelere, yeni 
     <title lang="tr">Tamirat Tadilat</title>
     <desc lang="tr">Mike, tarihi armalı bir yüksek performanslı araba istiyor ama uygun fiyatta bir Saab 9-3 bulmak kolay değil. Böyle kısıtlamalar içinde Edd manevra imkanı bulabilecek mi?</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/93/150026179007e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/65/150026179006e87f6bcc.jpg" />
   </programme>
   <programme start="20261222234500 +0000" stop="20261223030000 +0000" channel="ShowTV.tr@SD">
     <title lang="tr">Menekşe</title>
@@ -39873,11 +39891,15 @@ yaşayan biriyken, Hannah doğru kişiyi beklemiştir. Tom, Hannah ile bir iliş
     <title lang="tr">Müzedeki Gizem</title>
     <desc lang="tr">Don Wildman, Thomas Edison&apos;ın ruhu ile iletişim kurmak için düzenlenen bir seansı ve karda donarak ölümden dönen bir kadının hikâyesini inceliyor.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/4/160020959218e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/1/160020959217e87ecbc8.jpg" />
   </programme>
   <programme start="20261223001000 +0000" stop="20261223005500 +0000" channel="TLC.tr@SD">
     <title lang="tr">En Kötü Kabusun</title>
     <desc lang="tr">Bir dizi kötü deneyimden sonra Deborah, sonunda hayallerindeki erkeği bulduğuna inanır. İlişkinin evliliğe dönüşmesinden hemen sonra genç kadın gizemli bir şekilde kaybolur.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/3/170026701480e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/17/170026701479e87ecbc8.jpg" />
   </programme>
   <programme start="20261223001000 +0000" stop="20261223005500 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Otoyol Cehennemi</title>
@@ -39888,6 +39910,8 @@ yaşayan biriyken, Hannah doğru kişiyi beklemiştir. Tom, Hannah ile bir iliş
     <title lang="tr">Hurda Avcıları: Klasik Arabalar</title>
     <desc lang="tr">Ekip, bir İngiliz klasiğini, MGTD&apos;yi almak için Cumbria&apos;ya gidiyor. Tamir projesine kendini kaptıran Drew fazla ileri gittiğinden şüpheleniyor.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/40/150026179015e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/34/150026179014e87f6bcc.jpg" />
   </programme>
   <programme start="20261223002500 +0000" stop="20261223022000 +0000" channel="TRT1.tr@SD">
     <title lang="tr">Masumlar Apartmanı</title>
@@ -39920,6 +39944,8 @@ yaşayan biriyken, Hannah doğru kişiyi beklemiştir. Tom, Hannah ile bir iliş
     <title lang="tr">Unutulmuş Hazineler: Klasik Arabalar</title>
     <desc lang="tr">Henry ve Fuzz, şahane Amerikan arabalarıyla dolu bir garajı ziyaret eder. İkili, biraz kâr elde edebilecek güvenilir bir klasik seçmeye karar verir.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/72/160020959226e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/14/160020959225e87ecbc8.jpg" />
   </programme>
   <programme start="20261223005500 +0000" stop="20261223010000 +0000" channel="NTV.tr@SD">
     <title lang="tr">Hava Durumu</title>
@@ -39930,6 +39956,8 @@ yaşayan biriyken, Hannah doğru kişiyi beklemiştir. Tom, Hannah ile bir iliş
     <title lang="tr">Hayalimdeki Ev</title>
     <desc lang="tr">Chip ve Joanna Gaines yıkık dökük evleri alıp insanların hayallerindeki evlere dönüştürüyorlar. Bu şekilde tüm semti canlandırıyorlar.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/86/170026701488e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/32/170026701487e87ecbc8.jpg" />
   </programme>
   <programme start="20261223005500 +0000" stop="20261223014000 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Otoyol Cehennemi</title>
@@ -39969,6 +39997,8 @@ yaşayan biriyken, Hannah doğru kişiyi beklemiştir. Tom, Hannah ile bir iliş
     <title lang="tr">Garaj Doktoru</title>
     <desc lang="tr">ABD&apos;nin her yanında garajlar kapanıyor. Gas Monkey garajının sahibi Richard Rawlings zor durumdaki garajları düze çıkarıp kârlı hale getirmek için bilgi ve tecrübesini kullanıyor.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/46/150026179023e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/54/150026179022e87f6bcc.jpg" />
   </programme>
   <programme start="20261223011500 +0000" stop="20261223014500 +0000" channel="24TV.tr@SD">
     <title lang="tr">8. Etap</title>
@@ -40003,11 +40033,15 @@ Bu programda yok yok! En sıcak haberler, en ilginç olaylar, modadan estetiğe,
     <title lang="tr">Alaska&apos;nın Mimarları</title>
     <desc lang="tr">Alaskalı müteahhit Adam Tchappat&apos;ın Wrangell Dağlarındaki aile evi inşaatında çalışan işçilerin sayısı gönüllü itfaiyecilik görevleri yüzünden yarıya düşüyor.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/12/160020960234e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/85/160020960233e87ecbc8.jpg" />
   </programme>
   <programme start="20261223014000 +0000" stop="20261223022000 +0000" channel="TLC.tr@SD">
     <title lang="tr">Johnston Ailesi</title>
     <desc lang="tr">Amber ailenin alerjisi için çözüm arar. Eski sevgilisinin yeni bir kızla olan fotoğrafını sosyal medyada gören Anna&apos;nın canı sıkılır.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/87/170026701496e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/84/170026701495e87ecbc8.jpg" />
   </programme>
   <programme start="20261223014000 +0000" stop="20261223022500 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
@@ -40050,6 +40084,8 @@ Bu programda yok yok! En sıcak haberler, en ilginç olaylar, modadan estetiğe,
     <title lang="tr">Son Şans Tamirhanesi</title>
     <desc lang="tr">Tony, Joey&apos;nin onun eski Camaro&apos;su için yardım istemesine şaşırır. Yıllarca çürümeye terk edilen aile yadigârı Jeep CJ-5 ise eski görkemine kavuşur.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/55/150026179031e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/53/150026179030e87f6bcc.jpg" />
   </programme>
   <programme start="20261223015500 +0000" stop="20261223020000 +0000" channel="NTV.tr@SD">
     <title lang="tr">Hava Durumu</title>
@@ -40075,6 +40111,8 @@ Bu programda yok yok! En sıcak haberler, en ilginç olaylar, modadan estetiğe,
     <title lang="tr">Nasıl Yapılmış?</title>
     <desc lang="tr">Araba tamponları, şeker çubukları (İngiltere&apos;de &apos;rock&apos; denir), ışık filtreleri, kamera filtreleri ve buharlı modeller mercek altına alınan gündelik objelerden sadece bazıları.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/91/160020960242e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/76/160020960241e87ecbc8.jpg" />
   </programme>
   <programme start="20261223022000 +0000" stop="20261223030500 +0000" channel="TRT1.tr@SD">
     <title lang="tr">Hayallerinin Peşinde</title>
@@ -40085,6 +40123,8 @@ Bu programda yok yok! En sıcak haberler, en ilginç olaylar, modadan estetiğe,
     <title lang="tr">Akdeniz Rüyası</title>
     <desc lang="tr">Bir kadın, İspanya Valencia&apos;da rüyalarındaki yuvayı aramaktadır. Sahile yakın olan ve yaşlı köpeği için bir asansörü bulunan iki odalı bir mülk istemektedir.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/77/170026702504e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/2/170026702503e87ecbc8.jpg" />
   </programme>
   <programme start="20261223022500 +0000" stop="20261223030000 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
@@ -40113,16 +40153,22 @@ Midyat’ın binlerce yıllık geçmişinin izleri üzerinde yeşeren bir aşk h
     <title lang="tr">Unutulmuş Hazineler</title>
     <desc lang="tr">Sunucu Henry Cole ve motosiklet tamircisi Sam Lovegrove, Britanya&apos;nın en kıymetli terk edilmiş araçlarını bulmak, satın almak ve onlardan kâr etmek için yollara düşerler.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/49/150026179039e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/91/150026179038e87f6bcc.jpg" />
   </programme>
   <programme start="20261223023500 +0000" stop="20261223030000 +0000" channel="DMAX.tr@SD">
     <title lang="tr">Nasıl Yapılmış?</title>
     <desc lang="tr">Şemsiye, gümüş sofra takımı, çelik metre ve dıştan takma motor gibi günlük kullandığımız eşyaların nasıl yapıldığını öğreneceksiniz.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/68/160020960250e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/76/160020960249e87ecbc8.jpg" />
   </programme>
   <programme start="20261223024000 +0000" stop="20261223030000 +0000" channel="TLC.tr@SD">
     <title lang="tr">Akdeniz Rüyası</title>
     <desc lang="tr">Los Angeles&apos;tan bir çift, İspanya, Cullera&apos;da hayallerindeki evi arıyor. Okyanus manzaralı ve özel havuzlu müstakil bir ev istiyorlar.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/65/170026702512e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/38/170026702511e87ecbc8.jpg" />
   </programme>
   <programme start="20261223025500 +0000" stop="20261223030000 +0000" channel="TRTHaber.tr@SD">
     <title lang="tr">Hava Durumu</title>
@@ -40140,6 +40186,8 @@ Midyat’ın binlerce yıllık geçmişinin izleri üzerinde yeşeren bir aşk h
     <title lang="tr">Nasıl Yapılır?</title>
     <desc lang="tr">Günümüz dünyasını oluşturan pek çok nesne çok karmaşık mühendislik ve imalat süreçlerinin ürünüdür. Bu eşyalar nasıl üretiliyor acaba.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/16/150026180047e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/61/150026180046e87f6bcc.jpg" />
   </programme>
   <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="TRTHaber.tr@SD">
     <title lang="tr">Haber 06</title>
@@ -40190,11 +40238,15 @@ Psikolog Devin ve Aslan’ın yolları işte bu yolculukta kesişir. Devin de k�
     <title lang="tr">Emlak Avcıları</title>
     <desc lang="tr">Tüm dünyadan, ev satın almak isteyen potansiyel müşteriler, yurtdışındaki mülkleri araştırıyor. Roma stili sütunlardan, İspanyol tarzı kemerlere, acaba hangi tarzı seçecekler?</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/36/170026702520e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/51/170026702519e87ecbc8.jpg" />
   </programme>
   <programme start="20261223030000 +0000" stop="20261223032900 +0000" channel="DMAX.tr@SD">
     <title lang="tr">Nasıl Yapılmış?</title>
     <desc lang="tr">Neşter, yağlı boya, İngiliz polis başlıkları ve buz baltaları yakın plana alınan günlük eşyaların bazıları.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/79/160020960258e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/55/160020960257e87ecbc8.jpg" />
   </programme>
   <programme start="20261223030000 +0000" stop="20261223053000 +0000" channel="Sinema1002.tr@SD">
     <title lang="tr">Dalgalar</title>
@@ -40222,11 +40274,15 @@ Psikolog Devin ve Aslan’ın yolları işte bu yolculukta kesişir. Devin de k�
     <title lang="tr">Nasıl Yapılır?</title>
     <desc lang="tr">Günümüz dünyasını oluşturan pek çok nesne çok karmaşık mühendislik ve imalat süreçlerinin ürünüdür. Bu eşyalar nasıl üretiliyor acaba?</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/2/150026180055e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/89/150026180054e87f6bcc.jpg" />
   </programme>
   <programme start="20261223032900 +0000" stop="20261223035800 +0000" channel="DMAX.tr@SD">
     <title lang="tr">Nasıl Yapılmış?</title>
     <desc lang="tr">Program, gündelik kullandığımız eşyaları ele almaya devam ediyor - radyo yayınları, minyatür gümüş eşyalar, uçan balon sepetleri ve dart oklarının nasıl yapıldığını göreceğiz.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/10/160020961266e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/72/160020961265e87ecbc8.jpg" />
   </programme>
   <programme start="20261223033000 +0000" stop="20261223040000 +0000" channel="TGRTHaber.tr@SD">
     <title lang="tr">Dünyada Bugün</title>
@@ -40261,6 +40317,8 @@ Psikolog Devin ve Aslan’ın yolları işte bu yolculukta kesişir. Devin de k�
     <title lang="tr">Emlak Avcıları</title>
     <desc lang="tr">Tüm dünyadan, ev satın almak isteyen potansiyel müşteriler, yurtdışındaki mülkleri araştırıyor. Roma stili sütunlardan, İspanyol tarzı kemerlere, acaba hangi tarzı seçecekler?</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/34/170026702528e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/55/170026702527e87ecbc8.jpg" />
   </programme>
   <programme start="20261223033000 +0000" stop="20261223054500 +0000" channel="Sinema2.tr@SD">
     <title lang="tr">U.s. Palmese</title>
@@ -40286,6 +40344,8 @@ Psikolog Devin ve Aslan’ın yolları işte bu yolculukta kesişir. Devin de k�
     <title lang="tr">Nasıl Yapılır?</title>
     <desc lang="tr">Günümüz dünyasını oluşturan pek çok nesne çok karmaşık mühendislik ve imalat süreçlerinin ürünüdür. Bu eşyalar nasıl üretiliyor acaba?</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/53/150026180063e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/66/150026180062e87f6bcc.jpg" />
   </programme>
   <programme start="20261223035000 +0000" stop="20261223035500 +0000" channel="NTV.tr@SD">
     <title lang="tr">Paranın Nabzı</title>
@@ -40302,6 +40362,8 @@ Piyasalarda bugün ne oldu, şu an ne oluyor, gelecekte ne olabilir? Tüm bu sor
     <title lang="tr">Tamirat Tadilat: Rüya Arabalar</title>
     <desc lang="tr">Araba satış duayeni Mike Brewer ve tamirci Marc &apos;Elvis&apos; Priestley, oto meraklılarının hayallerindeki arabayı almak için istenmeyen araçlarını takas etmelerine yardımcı oluyor.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/89/160020961274e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/20/160020961273e87ecbc8.jpg" />
   </programme>
   <programme start="20261223040000 +0000" stop="20261223065500 +0000" channel="TRTHaber.tr@SD">
     <title lang="tr">TRT HABER&apos;de Dün Bugün</title>
@@ -40375,11 +40437,15 @@ gelişmeler ayrıntılarıyla ekrana geliyor.</desc>
     <title lang="tr">Emlak Avcıları</title>
     <desc lang="tr">Tüm dünyadan, ev satın almak isteyen potansiyel müşteriler, yurtdışındaki mülkleri araştırıyor. Roma stili sütunlardan, İspanyol tarzı kemerlere, acaba hangi tarzı seçecekler?</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/55/170026703536e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/5/170026703535e87ecbc8.jpg" />
   </programme>
   <programme start="20261223041500 +0000" stop="20261223044000 +0000" channel="DiscoveryChannel.tr@SD">
     <title lang="tr">Nasıl Yapılır?</title>
     <desc lang="tr">Günümüz dünyasını oluşturan pek çok nesne çok karmaşık mühendislik ve imalat süreçlerinin ürünüdür. Bu eşyalar nasıl üretiliyor acaba?</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/83/150026180071e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/79/150026180070e87f6bcc.jpg" />
   </programme>
   <programme start="20261223041500 +0000" stop="20261223050000 +0000" channel="NOWTV.tr@SD">
     <title lang="tr">Zafer Söken ile İlk Bakış</title>
@@ -40400,6 +40466,8 @@ gelişmeler ayrıntılarıyla ekrana geliyor.</desc>
     <title lang="tr">Emlak Avcıları</title>
     <desc lang="tr">Tüm dünyadan, ev satın almak isteyen potansiyel müşteriler, yurtdışındaki mülkleri araştırıyor. Roma stili sütunlardan, İspanyol tarzı kemerlere, acaba hangi tarzı seçecekler?</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/43/170026703544e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/8/170026703543e87ecbc8.jpg" />
   </programme>
   <programme start="20261223043000 +0000" stop="20261223051500 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
@@ -40410,6 +40478,8 @@ gelişmeler ayrıntılarıyla ekrana geliyor.</desc>
     <title lang="tr">Alaska&apos;yı Mesken Tuttuk</title>
     <desc lang="tr">Alaska&apos;nın ortalarında, uygarlıktan uzak, yabanda doğup büyümüş bir aile yaşıyor. Billy ve Amy Brown ile yedi çocukları yaşamlarını sürdürmek için birbirlerine güvenmek zorundalar.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/16/150026181079e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/0/150026180078e87f6bcc.jpg" />
   </programme>
   <programme start="20261223045000 +0000" stop="20261223050000 +0000" channel="TGRTHaber.tr@SD">
     <title lang="tr">Hayatın içinden</title>
@@ -40422,6 +40492,8 @@ gelişmeler ayrıntılarıyla ekrana geliyor.</desc>
     <title lang="tr">Bagaj Savaşları</title>
     <desc lang="tr">Kayıp eşya müzayedesinde 1980&apos;lerden kalma bir müzik seti satışa sunuluyor. Kilitli bir sandıktan çıkan değerli bir Oz Büyücüsü parçası bir alıcıyı mutlu ediyor.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/99/160020961282e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/69/160020961281e87ecbc8.jpg" />
   </programme>
   <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="TGRTHaber.tr@SD">
     <title lang="tr">Okan Ateş ile Günaydın Türkiye</title>
@@ -40465,6 +40537,8 @@ gelişmeler ayrıntılarıyla ekrana geliyor.</desc>
     <title lang="tr">Rüya Gibi Evler</title>
     <desc lang="tr">Tarek ile Christina El Moussa müzayedelerde peşin parayla ev alıyorlar. Çoğu zaman kendisini görmeden aldıkları bu evleri yenileyip satıyorlar. Bu işten kâr edebileckler mi acaba?</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/18/170026703552e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/34/170026703551e87ecbc8.jpg" />
   </programme>
   <programme start="20261223050000 +0000" stop="20261223090000 +0000" channel="Tele1.tr@SD">
     <title lang="tr">TELE 1</title>
@@ -40490,11 +40564,15 @@ gelişmeler ayrıntılarıyla ekrana geliyor.</desc>
     <title lang="tr">Bagaj Savaşları</title>
     <desc lang="tr">Alıcılar hayatta bir kez yaşanacak bir müzayede deneyimi için Güney Afrika&apos;ya gidiyor. Billy bir tören maskesine değer biçiyor. Uzmanlık alanları dışında kâr edebilecekler mi?</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/28/160020961290e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/28/160020961289e87ecbc8.jpg" />
   </programme>
   <programme start="20261223053000 +0000" stop="20261223062000 +0000" channel="DiscoveryChannel.tr@SD">
     <title lang="tr">Alaska&apos;yı Mesken Tuttuk</title>
     <desc lang="tr">Alaska&apos;nın ortalarında, uygarlıktan uzak, yabanda doğup büyümüş bir aile yaşıyor. Billy ve Amy Brown ile yedi çocukları yaşamlarını sürdürmek için birbirlerine güvenmek zorundalar.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/67/150026181087e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/69/150026181086e87f6bcc.jpg" />
   </programme>
   <programme start="20261223053000 +0000" stop="20261223071500 +0000" channel="StarTV.tr@SD">
     <title lang="tr">Cansu Canan ile Bugün</title>
@@ -40522,6 +40600,8 @@ gelişmeler ayrıntılarıyla ekrana geliyor.</desc>
     <title lang="tr">Rüya Gibi Evler</title>
     <desc lang="tr">Tarek ile Christina El Moussa müzayedelerde peşin parayla ev alıyorlar. Çoğu zaman kendisini görmeden aldıkları bu evleri yenileyip satıyorlar. Bu işten kâr edebileckler mi acaba?</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/60/170026703560e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/40/170026703559e87ecbc8.jpg" />
   </programme>
   <programme start="20261223053000 +0000" stop="20261223080000 +0000" channel="Sinema1002.tr@SD">
     <title lang="tr">Dünya Ticaret Merkezi</title>
@@ -40537,6 +40617,8 @@ gelişmeler ayrıntılarıyla ekrana geliyor.</desc>
     <title lang="tr">Depo Savaşları: Teksas</title>
     <desc lang="tr">Teksas&apos;taki bir grup alıcı onları mezatın yıldızı yapacak yüksek getirili ürünlere ulaşma umuduyla haczedilen depoları almak için rekabet eder.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/98/160020962298e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/47/160020962297e87ecbc8.jpg" />
   </programme>
   <programme start="20261223060000 +0000" stop="20261223075000 +0000" channel="24TV.tr@SD">
     <title lang="tr">Analiz Sentez</title>
@@ -40592,6 +40674,8 @@ gelişmeler ayrıntılarıyla ekrana geliyor.</desc>
     <title lang="tr">Rüya Gibi Evler</title>
     <desc lang="tr">Tarek ile Christina El Moussa müzayedelerde peşin parayla ev alıyorlar. Çoğu zaman kendisini görmeden aldıkları bu evleri yenileyip satıyorlar. Bu işten kâr edebileckler mi acaba?</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/21/170026703568e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/39/170026703567e87ecbc8.jpg" />
   </programme>
   <programme start="20261223060000 +0000" stop="20261223064500 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Uçak Kazası Raporu</title>
@@ -40612,11 +40696,15 @@ gelişmeler ayrıntılarıyla ekrana geliyor.</desc>
     <title lang="tr">Depo Savaşları: Teksas</title>
     <desc lang="tr">Teksas&apos;taki bir grup alıcı onları mezatın yıldızı yapacak yüksek getirili ürünlere ulaşma umuduyla haczedilen depoları almak için rekabet eder.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/17/160020962306e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/20/160020962305e87ecbc8.jpg" />
   </programme>
   <programme start="20261223062000 +0000" stop="20261223070500 +0000" channel="DiscoveryChannel.tr@SD">
     <title lang="tr">Tamirat Tadilat</title>
     <desc lang="tr">Mike bulduğu 1970&apos;lerden kalma, temiz spor arabanın tamir edilebilecek kaçmaz bir parça olduğunu düşünüyor. Ama Edd&apos;in motoru yenilemesi gerek. Bu işten kâr edecekler mi acaba?</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/47/150026181095e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/18/150026181094e87f6bcc.jpg" />
   </programme>
   <programme start="20261223062000 +0000" stop="20261223064500 +0000" channel="SportsTV.tr@SD">
     <title lang="tr">Taha Erpulat İle Pilates</title>
@@ -40635,6 +40723,8 @@ Manşetleri ve ekonomi basınını analiz ediyor, dünya piyasalarına yakından
     <title lang="tr">Ağır Kardeşler</title>
     <desc lang="tr">Neşeli kız kardeşler Amy ve Tammy Slaton, morbid obezdir. Kilo verme yolculuklarına devam ederlerken, her zamankinden daha fazla iniş ve çıkış yaşıyorlar!</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/40/170026704576e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/71/170026704575e87ecbc8.jpg" />
   </programme>
   <programme start="20261223064500 +0000" stop="20261223084500 +0000" channel="SinemaAksiyon.tr@SD">
     <title lang="tr">Soysuzlar</title>
@@ -40657,6 +40747,8 @@ Manşetleri ve ekonomi basınını analiz ediyor, dünya piyasalarına yakından
     <title lang="tr">Ev Taşıma Operasyonu</title>
     <desc lang="tr">Evleri bir yerden diğerine taşıma konusunda uzman olan çılgın marangozlar, mühendisler ve kamyoncuların maceraları.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/50/160020962314e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/24/160020962313e87ecbc8.jpg" />
   </programme>
   <programme start="20261223065000 +0000" stop="20261223070000 +0000" channel="TGRTHaber.tr@SD">
     <title lang="tr">Hayatın içinden</title>
@@ -40727,6 +40819,8 @@ Ayrıca sosyal sorumluluk projelerine yer veriliyor. Özellikle kadın sağlığ
     <title lang="tr">Tamirat Tadilat</title>
     <desc lang="tr">Mike tek kişilik bir Isetta buluyor. Yarı araba, yarı motosiklet olan bu klasik aracı sürmek bir zevk ama tamiri hiç öyle değil! Edd ile Mike bundan kâr edebilecekler mi acaba?</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/31/150026181103e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/5/150026181102e87f6bcc.jpg" />
   </programme>
   <programme start="20261223071500 +0000" stop="20261223101500 +0000" channel="StarTV.tr@SD">
     <title lang="tr">Sefirin Kızı</title>
@@ -40741,6 +40835,8 @@ Bir düğün gecesinde ortadan kaybolan sefirin kızı, tam dokuz yıl sonra, ba
     <title lang="tr">Ev Taşıma Operasyonu</title>
     <desc lang="tr">Evleri bir yerden diğerine taşıma konusunda uzman olan çılgın marangozlar, mühendisler ve kamyoncuların maceraları.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/49/160020962322e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/11/160020962321e87ecbc8.jpg" />
   </programme>
   <programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="Ekoturk.tr@SD">
     <title lang="tr">Araştırma Masası</title>
@@ -40771,6 +40867,8 @@ Ayrıca yurdun dört bir yayınından farklı konu ve konuklar, ünlü şef Beyh
     <title lang="tr">İhtişamlı Düğünüm</title>
     <desc lang="tr">Çingene genç Maquayla&apos;nın çocukluk sevgilisi Thomas&apos;la evlenmesi için Sondra, çiçekli bir elbiseyi korumaya çalışır ama elbise bir felakete sürüklenir.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/22/170026704584e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/44/170026704583e87ecbc8.jpg" />
   </programme>
   <programme start="20261223074000 +0000" stop="20261223083500 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Kuzeyin Kahramanları</title>
@@ -40794,11 +40892,15 @@ Piyasalarda bugün ne oldu, şu an ne oluyor, gelecekte ne olabilir? Tüm bu sor
     <title lang="tr">Alaska Hava Yolları</title>
     <desc lang="tr">Alaska&apos;nın en çetin kışlarından biri. Ariel kayıp bir arkadaşının arama çalışmalarına katılıyor, Sarah ise bir yerde mahsur kalan bir pilotu kurtarmak için zorlu bir iniş deniyor.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/48/160020963330e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/23/160020962329e87ecbc8.jpg" />
   </programme>
   <programme start="20261223075000 +0000" stop="20261223081300 +0000" channel="DiscoveryChannel.tr@SD">
     <title lang="tr">Nasıl Yapılır?</title>
     <desc lang="tr">Günümüz dünyasını oluşturan pek çok nesne çok karmaşık mühendislik ve imalat süreçlerinin ürünüdür. Bu eşyalar nasıl üretiliyor acaba?</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/77/150026181111e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/81/150026181110e87f6bcc.jpg" />
   </programme>
   <programme start="20261223075000 +0000" stop="20261223080000 +0000" channel="24TV.tr@SD">
     <title lang="tr">Hava Durumu</title>
@@ -40884,6 +40986,8 @@ Bunların yanı sıra Çağla Şıkel; hayatınızı kolaylaştıracak, bütçe 
     <title lang="tr">Nasıl Yapılır?</title>
     <desc lang="tr">Günümüz dünyasını oluşturan pek çok nesne çok karmaşık mühendislik ve imalat süreçlerinin ürünüdür. Bu eşyalar nasıl üretiliyor acaba?</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/67/150026182119e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/89/150026182118e87f6bcc.jpg" />
   </programme>
   <programme start="20261223081500 +0000" stop="20261223085000 +0000" channel="TGRTHaber.tr@SD">
     <title lang="tr">Gündem Ekonomi</title>
@@ -40927,11 +41031,15 @@ Bunların yanı sıra Çağla Şıkel; hayatınızı kolaylaştıracak, bütçe 
     <title lang="tr">Johnston Ailesi</title>
     <desc lang="tr">Birçok tabloya imza atan Elizabeth ilk sergisini heyecanla bekler ama ailesinin sergiye mezat gözüyle bakması gerginliğe sebep olur.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/71/170026704592e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/99/170026704591e87ecbc8.jpg" />
   </programme>
   <programme start="20261223083500 +0000" stop="20261223085800 +0000" channel="DiscoveryChannel.tr@SD">
     <title lang="tr">Mucize Dönüşümler</title>
     <desc lang="tr">Ekip, en sevdikleri çalışanlarının yatak odasını yeniler. Eski bir araba camını şık bir makyaj aynasına dönüştürürler.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/90/150026182127e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/21/150026182126e87f6bcc.jpg" />
   </programme>
   <programme start="20261223083500 +0000" stop="20261223093000 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
@@ -40959,6 +41067,8 @@ Futboldan basketbola, tenis ve voleybola kadar geniş bir yelpazede sporun farkl
     <title lang="tr">Kırsalda Yaşamak Zor</title>
     <desc lang="tr">Raney ailesi Vermont&apos;ta yaşayan bir çift için yerleşkecilik hünerlerini konuşturuyor. Marty zorlu arazide güvenli bir yol açıyor, Misty yeraltı bahçesi inşa ediyor.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/25/160020963338e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/35/160020963337e87ecbc8.jpg" />
   </programme>
   <programme start="20261223085000 +0000" stop="20261223090000 +0000" channel="TGRTHaber.tr@SD">
     <title lang="tr">Hayatın içinden</title>
@@ -40976,6 +41086,8 @@ Futboldan basketbola, tenis ve voleybola kadar geniş bir yelpazede sporun farkl
     <title lang="tr">Mucize Dönüşümler</title>
     <desc lang="tr">Ekip, genç bir çocuğun sıradan yatak odasını izci temalı harika bir mekâna dönüştürme görevini üstlenir.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/62/150026182135e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/44/150026182134e87f6bcc.jpg" />
   </programme>
   <programme start="20261223090000 +0000" stop="20261223093500 +0000" channel="24TV.tr@SD">
     <title lang="tr">Moderatör</title>
@@ -41055,6 +41167,8 @@ Siyaset dünyasının sıcak başlıkları, son dakika bilgileri ve bildiğiniz 
     <title lang="tr">Mucize Dönüşümler</title>
     <desc lang="tr">Amie ve Jolie, onlara özgü partilerden biri olan Junk-o-rama Mezuniyet Balosu için bir fotoğraf kabini ve eski bavullardan bir sehpa yapar.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/11/150026182143e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/36/150026182142e87f6bcc.jpg" />
   </programme>
   <programme start="20261223092500 +0000" stop="20261223093000 +0000" channel="NTV.tr@SD">
     <title lang="tr">Piyasalar</title>
@@ -41088,6 +41202,8 @@ Borsa, döviz, faiz oranları ve dünya borsalarındaki hareketlilikle ilgili en
     <title lang="tr">100 Günde Rüya Ev</title>
     <desc lang="tr">Bir Harlem Globetrotter üyesi, kız arkadaşıyla birlikte yeni bir hayat kurmaya hazırlanıyor. Brian ve Mika&apos;nın evi kiradaki çift için inşaatı 100 gün içinde bitirmesi gerekiyor.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/43/170026704600e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/62/170026704599e87ecbc8.jpg" />
   </programme>
   <programme start="20261223093000 +0000" stop="20261223102500 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
@@ -41112,6 +41228,8 @@ Borsa, döviz, faiz oranları ve dünya borsalarındaki hareketlilikle ilgili en
     <title lang="tr">Mucize Dönüşümler</title>
     <desc lang="tr">Teksaslı müzisyen John Evans için rock-roll temalı bir oturma odası tasarlayan Amie ve Jolie, eski piyano tuşlarından bir sehpa yapar.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/80/150026182151e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/39/150026182150e87f6bcc.jpg" />
   </programme>
   <programme start="20261223094500 +0000" stop="20261223143000 +0000" channel="NOWTV.tr@SD">
     <title lang="tr">Yasak Elma</title>
@@ -41212,6 +41330,8 @@ Piyasalarda bugün ne oldu, şu an ne oluyor, gelecekte ne olabilir? Tüm bu sor
     <title lang="tr">Kumsal Evi Avcıları</title>
     <desc lang="tr">Washington&apos;ın yerlileri hayatlarında yeni bir başlangıca ihtiyaç duydukları bir dönemden geçiyorlar.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/89/150026183159e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/66/150026183158e87f6bcc.jpg" />
   </programme>
   <programme start="20261223101500 +0000" stop="20261223120000 +0000" channel="StarTV.tr@SD">
     <title lang="tr">Fazilet Hanım ve Kızları</title>
@@ -41232,6 +41352,8 @@ Piyasalarda bugün ne oldu, şu an ne oluyor, gelecekte ne olabilir? Tüm bu sor
     <title lang="tr">Kumsal Evi Avcıları</title>
     <desc lang="tr">Emekli olduktan sonra kızına yakın bir yerde yaşamak isteyen anne için Kuzey Carolina&apos;nın sahil kasabaları gözden geçirelecek.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/0/150026183167e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/58/150026183166e87f6bcc.jpg" />
   </programme>
   <programme start="20261223103000 +0000" stop="20261223124500 +0000" channel="SinemaAksiyon.tr@SD">
     <title lang="tr">Kartal Göz</title>
@@ -41255,11 +41377,15 @@ Modern çağ ile büyü ve efsanenin iç içe geçtiği bu yeni evrende, Nolan h
     <title lang="tr">100 Günde Rüya Ev</title>
     <desc lang="tr">Müşterileri için yüzlerce proje tamamlayan Brian ve Mika kendileri için bir rüya evi tasarlamaya hazırlanıyor ama stil belirlemek göründüğü kadar kolay olmuyor!</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/6/170026705608e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/35/170026705607e87ecbc8.jpg" />
   </programme>
   <programme start="20261223104300 +0000" stop="20261223114200 +0000" channel="DMAX.tr@SD">
     <title lang="tr">Hurda Avcıları</title>
     <desc lang="tr">Drew Pritchard ve Viki Knott ülkenin dört bir yanına giderek sıra dışı, nadir ve tarihî hazineler toplayan müthiş koleksiyoncuları ziyaret eder.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/85/160020963346e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/82/160020963345e87ecbc8.jpg" />
   </programme>
   <programme start="20261223104500 +0000" stop="20261223134500 +0000" channel="KanalD.tr@SD">
     <title lang="tr">Gelinim Mutfakta</title>
@@ -41270,6 +41396,8 @@ Modern çağ ile büyü ve efsanenin iç içe geçtiği bu yeni evrende, Nolan h
     <title lang="tr">Kindig Garajı</title>
     <desc lang="tr">Dave Kindig, yüksek standartları olan müşterileri için eşsiz araçları restore eder. Her tür ve dönemden araçları baştan yaratır.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/51/150026183175e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/81/150026183174e87f6bcc.jpg" />
   </programme>
   <programme start="20261223105000 +0000" stop="20261223105500 +0000" channel="TRTHaber.tr@SD">
     <title lang="tr">Piyasa Raporu</title>
@@ -41399,16 +41527,22 @@ Futboldan basketbola, tenis ve voleybola kadar geniş bir yelpazede sporun farkl
     <title lang="tr">100 Günde Rüya Ev</title>
     <desc lang="tr">Bir çift kendi evlerini inşa etmeye karar veriyor. Brian ve Mika&apos;nın her iki tarafın da tarzını yansıtan ve herkesin seveceği bir tasarım yaratması gerekiyor.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/46/170026705616e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/36/170026705615e87ecbc8.jpg" />
   </programme>
   <programme start="20261223113500 +0000" stop="20261223122000 +0000" channel="DiscoveryChannel.tr@SD">
     <title lang="tr">Kindig Garajı</title>
     <desc lang="tr">Dave Kindig, yüksek standartları olan müşterileri için eşsiz araçları restore eder. Her tür ve dönemden araçları baştan yaratır.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/73/150026183183e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/89/150026183182e87f6bcc.jpg" />
   </programme>
   <programme start="20261223114200 +0000" stop="20261223124100 +0000" channel="DMAX.tr@SD">
     <title lang="tr">Hurda Avcıları</title>
     <desc lang="tr">Drew, Al&apos;la bağlantılarını ziyaret eder, Kent&apos;teki bir gar deposunda klasik bir tabela ve Sussex&apos;teki bir antikacıda Afrika koloni masası bulunur.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/30/160020963354e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/13/160020963353e87ecbc8.jpg" />
   </programme>
   <programme start="20261223114500 +0000" stop="20261223120000 +0000" channel="UlkeTV.tr@SD">
     <title lang="tr">Dünyadan Haberler</title>
@@ -41537,6 +41671,8 @@ Modern çağ ile büyü ve efsanenin iç içe geçtiği bu yeni evrende, Nolan h
     <title lang="tr">Kırsalda Yaşamak Zor</title>
     <desc lang="tr">Raney&apos;ler, çiftlik arazileri bataklıklarla kaplanmış bir çifte yardım eder. Çetin kış koşullarına dayanacak yapısal düzenlemeler yaparlar.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/4/150026184191e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/56/150026183190e87f6bcc.jpg" />
   </programme>
   <programme start="20261223122500 +0000" stop="20261223123000 +0000" channel="NTV.tr@SD">
     <title lang="tr">Paranın Nabzı</title>
@@ -41566,11 +41702,15 @@ Uzman konuklar, güncel veriler ve kapsamlı analizlerle, Türkiye&apos;nin gün
     <title lang="tr">Evliliğe 90 Gün</title>
     <desc lang="tr">Marissa şüpheye düşer. Mido ABD&apos;den ayrılmayı düşünür. Maxwell&apos;in ailesi Ashia&apos;nın yaşına şaşırır. Annabelle, Shea&apos;nın flörtözlüğünden rahatsız olur.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/31/170026705624e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/73/170026705623e87ecbc8.jpg" />
   </programme>
   <programme start="20261223124100 +0000" stop="20261223130800 +0000" channel="DMAX.tr@SD">
     <title lang="tr">Antika Avcıları</title>
     <desc lang="tr">Ton ile Allen Hollywood filmi sonlarının bir müzayedesine katılmak için Tinseltown&apos;a gidiyorlar. Ayrıca ikilimiz engebeli bir deve gezisi de yapıyor.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/26/160020963362e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/74/160020963361e87ecbc8.jpg" />
   </programme>
   <programme start="20261223124500 +0000" stop="20261223150000 +0000" channel="SinemaAksiyon.tr@SD">
     <title lang="tr">Kutsal Alan</title>
@@ -41648,6 +41788,8 @@ Uzman konuklar, güncel veriler ve kapsamlı analizlerle, Türkiye&apos;nin gün
     <title lang="tr">Antika Avcıları</title>
     <desc lang="tr">Allen ve Ton, New Orleans&apos;ta yaşayanlarla bir savaşa girmek üzere Big Easy&apos;e gider. Müzayedede bir müzik aleti çocukların nabzını yükseltir.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/79/160020964370e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/46/160020964369e87ecbc8.jpg" />
   </programme>
   <programme start="20261223131000 +0000" stop="20261223140500 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Otoyol Cehennemi</title>
@@ -41693,6 +41835,8 @@ Borsa, döviz, faiz oranları ve dünya borsalarındaki hareketlilikle ilgili en
     <title lang="tr">Tamirat Tadilat</title>
     <desc lang="tr">Mike ile Edd gerçek bir spor arabanın tanımı konusunda fikir yürütüyorlar. Gaza basıp hızlanmanın etkisini sırtında hissetmek isteyen Mike bu amaçla bir 1968 Corvette getiriyor.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/64/160020964378e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/78/160020964377e87ecbc8.jpg" />
   </programme>
   <programme start="20261223134500 +0000" stop="20261223135500 +0000" channel="NTV.tr@SD">
     <title lang="tr">Spor</title>
@@ -41709,6 +41853,8 @@ Futboldan basketbola, tenis ve voleybola kadar geniş bir yelpazede sporun farkl
     <title lang="tr">Tamirat Tadilat Dünya Turu</title>
     <desc lang="tr">Mike ve Elvis bol güneşli Portekiz&apos;e gider. Burada bir kült haline gelen Mini Moke, Mike&apos;ın gönlünde özel bir yer tutar.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/55/150026184199e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/96/150026184198e87f6bcc.jpg" />
   </programme>
   <programme start="20261223135000 +0000" stop="20261223140000 +0000" channel="TGRTHaber.tr@SD">
     <title lang="tr">Hayatın içinden</title>
@@ -41802,6 +41948,8 @@ Piyasalarda bugün ne oldu, şu an ne oluyor, gelecekte ne olabilir? Tüm bu sor
     <title lang="tr">Emlak Avcıları Amerika</title>
     <desc lang="tr">New York&apos;lu genç bir çift ilk evinin eğlenceli bir parti evi olmasını ister. Partnerlerden biri oyuncakları için geniş depolama alanı istese değeri konuya şüpheyle yaklaşır.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/15/170026705632e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/42/170026705631e87ecbc8.jpg" />
   </programme>
   <programme start="20261223143000 +0000" stop="20261223163000 +0000" channel="Sinema1001.tr@SD">
     <title lang="tr">Bab&apos;aziz: Ruhunu Tefekkür Eden Prens</title>
@@ -41818,11 +41966,15 @@ Teknolojinin sanata yansımalarından, dünyadaki kültürel gelişmelere, yeni 
     <title lang="tr">Tamirat Tadilat</title>
     <desc lang="tr">Oto taciri Mike Brewer ile usta tamirci Edd China köhne klasik arabaları alıp onlardan harika otomobiller yaratıyorlar.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/17/160020964386e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/23/160020964385e87ecbc8.jpg" />
   </programme>
   <programme start="20261223144000 +0000" stop="20261223152500 +0000" channel="DiscoveryChannel.tr@SD">
     <title lang="tr">Iskartadan Asfalta</title>
     <desc lang="tr">Derek, 1966 model Oldsmobile F-85&apos;i restore etmek için kardeşi Sean ile birlik olur. Ama aracın motorunda onları bekleyen feci bir sır vardır.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/89/150026184207e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/45/150026184206e87f6bcc.jpg" />
   </programme>
   <programme start="20261223144500 +0000" stop="20261223163000 +0000" channel="TGRTHaber.tr@SD">
     <title lang="tr">Pınar Ardor Işık ile Bu Akşam</title>
@@ -41905,6 +42057,8 @@ Teknolojinin sanata yansımalarından, dünyadaki kültürel gelişmelere, yeni 
     <title lang="tr">Emlak Avcıları Amerika</title>
     <desc lang="tr">Uzun zamandır birlikte olan bir çift Minneapolis-Saint Paul, Minnesota&apos;da ilk evini almak ister. Partnerlerden biri restore edebileceği bir ev isterken diğeri tadilata karşı gelir.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/52/170026706640e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/51/170026705639e87ecbc8.jpg" />
   </programme>
   <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="NationalGeographic.tr@SD">
     <title lang="tr">Uçak Kazası Raporu</title>
@@ -41915,6 +42069,8 @@ Teknolojinin sanata yansımalarından, dünyadaki kültürel gelişmelere, yeni 
     <title lang="tr">Nasıl Yapılmış?</title>
     <desc lang="tr">Gündelik sıradan eşyaların nasıl yapıldığını yakın plana alan dizi devam ediyor. Telli cam, balık yemi ve karavan evler bu bölümün konularından.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/26/150026184215e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/66/150026184214e87f6bcc.jpg" />
   </programme>
   <programme start="20261223152500 +0000" stop="20261223211500 +0000" channel="ShowTV.tr@SD">
     <title lang="tr">Show Ana Haber</title>
@@ -41932,6 +42088,8 @@ Teknolojinin sanata yansımalarından, dünyadaki kültürel gelişmelere, yeni 
     <title lang="tr">Hayalimdeki Ev</title>
     <desc lang="tr">Chip ve Joanna Gaines yıkık dökük evleri alıp insanların hayallerindeki evlere dönüştürüyorlar. Bu şekilde tüm semti canlandırıyorlar.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/97/170026706648e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/37/170026706647e87ecbc8.jpg" />
   </programme>
   <programme start="20261223153500 +0000" stop="20261223154000 +0000" channel="NTV.tr@SD">
     <title lang="tr">Piyasalar</title>
@@ -41943,6 +42101,8 @@ Borsa, döviz, faiz oranları ve dünya borsalarındaki hareketlilikle ilgili en
     <title lang="tr">Depo Savaşları: Teksas</title>
     <desc lang="tr">Teksas&apos;taki bir grup alıcı onları mezatın yıldızı yapacak yüksek getirili ürünlere ulaşma umuduyla haczedilen depoları almak için rekabet eder.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/85/160020964394e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/74/160020964393e87ecbc8.jpg" />
   </programme>
   <programme start="20261223154000 +0000" stop="20261223154500 +0000" channel="NTV.tr@SD">
     <title lang="tr">Uzman Bakışı</title>
@@ -41960,6 +42120,8 @@ Futboldan basketbola, tenis ve voleybola kadar geniş bir yelpazede sporun farkl
     <title lang="tr">Nasıl Yapılmış?</title>
     <desc lang="tr">Gündelik sıradan eşyaların nasıl yapıldığını yakın plana alan dizi devam ediyor. Ameliyat araç-gereçleri, iki katlı otobüsler ve ketçap bu bölümün konuları arasında.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/70/150026184223e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/52/150026184222e87f6bcc.jpg" />
   </programme>
   <programme start="20261223155500 +0000" stop="20261223160000 +0000" channel="TRTHaber.tr@SD">
     <title lang="tr">Piyasa Raporu</title>
@@ -42057,6 +42219,8 @@ Deneyimli spiker Nazlı Çelik&apos;in sunduğu Star Haber&apos;de gündemdeki o
     <title lang="tr">Depo Savaşları: Teksas</title>
     <desc lang="tr">Teksas&apos;taki bir grup alıcı onları mezatın yıldızı yapacak yüksek getirili ürünlere ulaşma umuduyla haczedilen depoları almak için rekabet eder.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/13/160020965402e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/12/160020965401e87ecbc8.jpg" />
   </programme>
   <programme start="20261223161000 +0000" stop="20261223161500 +0000" channel="NTV.tr@SD">
     <title lang="tr">Piyasalar</title>
@@ -42068,6 +42232,8 @@ Borsa, döviz, faiz oranları ve dünya borsalarındaki hareketlilikle ilgili en
     <title lang="tr">Alaska&apos;yı Mesken Tuttuk</title>
     <desc lang="tr">Kardeşler, fırtına yüzünden Alaska gezisi planlarını gözden geçirmek zorunda kalıyor. Billy&apos;den gelen şaşırtıcı haberin ardından eski bir dostla buluşmak için harekete geçiyorlar.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/9/150026185231e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/60/150026185230e87f6bcc.jpg" />
   </programme>
   <programme start="20261223161500 +0000" stop="20261223165000 +0000" channel="NTV.tr@SD">
     <title lang="tr">Ceyda Düvenci İle Bambaşka Sohbetler</title>
@@ -42109,11 +42275,15 @@ yanıt veriyor.</desc>
     <title lang="tr">Son Büyük Vurgun</title>
     <desc lang="tr">Mafyaya borcu olan bir film yapımcısı sigortadan para alma umuduyla ölümcül aksiyon sahneleriyle dolu bir Western filminde bir aktöre rol verir.</desc>
     <category lang="tr">Film</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/40/170026706656e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/35/170026706655e87ecbc8.jpg" />
   </programme>
   <programme start="20261223163000 +0000" stop="20261223183000 +0000" channel="DMAX.tr@SD">
     <title lang="tr">Altın Peşinde: Köpüklü Sular</title>
     <desc lang="tr">Dustin Hurt ve ekibi, Alaska&apos;nın azgın derelerinde her şeyi göze alarak şimdiye kadarki en zor ve tehlikeli sezonlarına başlar.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/11/170016081446e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/42/170016081445e87ecbc8.jpg" />
   </programme>
   <programme start="20261223163000 +0000" stop="20261223190000 +0000" channel="Sinema1001.tr@SD">
     <title lang="tr">Benden Bu Kadar</title>
@@ -42151,6 +42321,8 @@ yanıt veriyor.</desc>
     <title lang="tr">Alaska&apos;yı Mesken Tuttuk</title>
     <desc lang="tr">Kurt Sürüsü, Boomtown&apos;dan ilham alan yeni üslerini inşa ederken beklenmedik bir trajedi yaşanıyor ve bir aile üyesinin yası tutuluyor.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/69/150026185239e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/15/150026185238e87f6bcc.jpg" />
   </programme>
   <programme start="20261223170000 +0000" stop="20261223174500 +0000" channel="TRTHaber.tr@SD">
     <title lang="tr">Ana Haber 20</title>
@@ -42254,6 +42426,8 @@ Borsa, döviz, faiz oranları ve dünya borsalarındaki hareketlilikle ilgili en
     <title lang="tr">Doğuştan Usta</title>
     <desc lang="tr">Ant üç tekerli bir BMW Isetta üzerinde çalışır. Alev alan bir motor ve sorunlu frenler yüzünden atölyede zor anlar yaşanır.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/21/150026185247e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/34/150026185246e87f6bcc.jpg" />
   </programme>
   <programme start="20261223180000 +0000" stop="20261223195500 +0000" channel="NTV.tr@SD">
     <title lang="tr">Ahmet Mümtaz Taylan İle Empati</title>
@@ -42340,11 +42514,15 @@ Tüm olumsuzluklara rağmen ekip, kendilerini milyonlarca kişinin takip ettiği
     <title lang="tr">Predators</title>
     <desc lang="tr">Uzaydaki gizemli bir ormanda gözünü açan şiddete meyilli sekiz yabancı çok geçmeden ormanın bir av alanı, kendilerinin ise av olduklarını anlarlar.</desc>
     <category lang="tr">Film</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/7/170026706664e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/55/170026706663e87ecbc8.jpg" />
   </programme>
   <programme start="20261223183000 +0000" stop="20261223193000 +0000" channel="DMAX.tr@SD">
     <title lang="tr">Yürüyen Evler</title>
     <desc lang="tr">Andy Ellis zorlukların en büyüğüne kafa tutarak evlerini ülkenin diğer ucuna taşıyan gözü kara Yeni Zelandalıları takip ediyor.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/0/160020965415e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/1/160020965414e87ecbc8.jpg" />
   </programme>
   <programme start="20261223184500 +0000" stop="20261223203000 +0000" channel="SinemaAile.tr@SD">
     <title lang="tr">Kovboy Çocuklar</title>
@@ -42355,6 +42533,8 @@ Tüm olumsuzluklara rağmen ekip, kendilerini milyonlarca kişinin takip ettiği
     <title lang="tr">Tamirat Tadilat Dünya Turu</title>
     <desc lang="tr">Mike ve Elvis, aldıkları en nadir araçlardan biri olan Anadol STC16 için Türkiye&apos;ye gelir. Ancak buldukları araç ciddi bir restorasyon ister.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/66/150026185255e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/40/150026185254e87f6bcc.jpg" />
   </programme>
   <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="SinemaAksiyon.tr@SD">
     <title lang="tr">Kriminal Polis</title>
@@ -42400,11 +42580,15 @@ Tüm olumsuzluklara rağmen ekip, kendilerini milyonlarca kişinin takip ettiği
     <title lang="tr">İçimdeki Canavarlar</title>
     <desc lang="tr">Salgınların daha hızlı yayıldığı ve parazitlerin daha dirençli olduğu kırılgan bir dünyada insan vücudu için çok daha tehlikeli tehditler kol gezer.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/86/160020965423e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/71/160020965422e87ecbc8.jpg" />
   </programme>
   <programme start="20261223195000 +0000" stop="20261223203500 +0000" channel="DiscoveryChannel.tr@SD">
     <title lang="tr">Amerikan Karteli</title>
     <desc lang="tr">Kaliforniya&apos;nın sakin Burbank kasabasında, bir polis cinayeti büyük bir insan avına dönüşür. İpuçları, Meksika&apos;nın kartelleriyle olası bağlantılı yerel bir çeteyi ortaya çıkarır.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/6/150026185263e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/56/150026185262e87f6bcc.jpg" />
   </programme>
   <programme start="20261223195500 +0000" stop="20261223200000 +0000" channel="NTV.tr@SD">
     <title lang="tr">Hava Durumu</title>
@@ -42488,16 +42672,22 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
     <title lang="tr">Son Büyük Vurgun</title>
     <desc lang="tr">Mafyaya borcu olan bir film yapımcısı sigortadan para alma umuduyla ölümcül aksiyon sahneleriyle dolu bir Western filminde bir aktöre rol verir.</desc>
     <category lang="tr">Film</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/64/170026706672e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/46/170026706671e87ecbc8.jpg" />
   </programme>
   <programme start="20261223203000 +0000" stop="20261223213000 +0000" channel="DMAX.tr@SD">
     <title lang="tr">Kırsalda Yaşamak Zor</title>
     <desc lang="tr">Raney&apos;ler daha önce görülmemiş yapıları ve yerleşkecilere yardım ve destek verdikleri yaklaşık 10 yıllık sürece dair en unutulmaz anlarını paylaşır.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/94/160020965431e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/23/160020965430e87ecbc8.jpg" />
   </programme>
   <programme start="20261223203500 +0000" stop="20261223212000 +0000" channel="DiscoveryChannel.tr@SD">
     <title lang="tr">Amerikan Karteli</title>
     <desc lang="tr">İnsan avı yoğunlaştıkça polis, Vineland Boyz çetesinin herkesin sandığından daha kurnaz olduğunu fark eder. Kolluk kuvvetlerinin çehresini sonsuza kadar değiştiren kararlar alınır.</desc>
     <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/7/150026186271e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/78/150026186270e87f6bcc.jpg" />
   </programme>
   <programme start="20261223204500 +0000" stop="20261223233000 +0000" channel="Sinema1002.tr@SD">
     <title lang="tr">Bir Zamanlar... Hollywood&apos;da</title>
@@ -42543,11 +42733,19 @@ Piyasalarda bugün ne oldu, şu an ne oluyor, gelecekte ne olabilir? Tüm bu sor
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/78/000518953571e87f1bca.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/24/000518953570e87f1bca.jpg" />
   </programme>
+  <programme start="20261223212000 +0000" stop="20261223220500 +0000" channel="DiscoveryChannel.tr@SD">
+    <title lang="tr">American Chopper</title>
+    <desc lang="tr">Eşsiz sipariş motosikletler üreten baba ve oğul Paul Tetul ile Orange County Choppers ekibinin bağırıp çağırmalarına ve zafer naralarına tanık olacaksınız.</desc>
+    <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/83/150026171709e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/98/150026171708e87f6bcc.jpg" />
+  </programme>
   <programme start="20261223213000 +0000" stop="20261223232000 +0000" channel="DMAX.tr@SD">
     <title lang="tr">Altın Peşinde: Köpüklü Sular</title>
     <desc lang="tr">Dustin Hurt ve ekibi, Alaska&apos;nın azgın derelerinde her şeyi göze alarak şimdiye kadarki en zor ve tehlikeli sezonlarına başlar.</desc>
     <category lang="tr">Belgesel</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/71/150041070841e87fbbce.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/89/170016081452e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/5/170016081451e87ecbc8.jpg" />
   </programme>
   <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="24TV.tr@SD">
     <title lang="tr">Günün Manşeti</title>
@@ -42555,6 +42753,13 @@ Piyasalarda bugün ne oldu, şu an ne oluyor, gelecekte ne olabilir? Tüm bu sor
     <category lang="tr">Haber</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/68/000524697013e87fbbce.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261216/3/000524697012e87fbbce.jpg" />
+  </programme>
+  <programme start="20261223220500 +0000" stop="20261223225000 +0000" channel="DiscoveryChannel.tr@SD">
+    <title lang="tr">Doğuştan Usta</title>
+    <desc lang="tr">Ant üç tekerli bir BMW Isetta üzerinde çalışır. Alev alan bir motor ve sorunlu frenler yüzünden atölyede zor anlar yaşanır.</desc>
+    <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/46/150026171717e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/86/150026171716e87f6bcc.jpg" />
   </programme>
   <programme start="20261223221500 +0000" stop="20261224010000 +0000" channel="Kanal7.tr@SD">
     <title lang="tr">Can Yoldaşım</title>
@@ -42567,6 +42772,15 @@ Piyasalarda bugün ne oldu, şu an ne oluyor, gelecekte ne olabilir? Tüm bu sor
     <title lang="tr">911: Arayan Katil miydi?</title>
     <desc lang="tr">Bir adam vahşice katledilen eşinin cesedini bulur. Adamın sakladığı bir şeyler olabilir mi? Güvenlik kameraları yalanları ve sırları ortaya çıkarır.</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/43/170026707680e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/9/170026707679e87ecbc8.jpg" />
+  </programme>
+  <programme start="20261223225000 +0000" stop="20261223233500 +0000" channel="DiscoveryChannel.tr@SD">
+    <title lang="tr">Tamirat Tadilat Dünya Turu</title>
+    <desc lang="tr">Mike ve Elvis, aldıkları en nadir araçlardan biri olan Anadol STC16 için Türkiye&apos;ye gelir. Ancak buldukları araç ciddi bir restorasyon ister.</desc>
+    <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/82/150026171725e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/75/150026171724e87f6bcc.jpg" />
   </programme>
   <programme start="20261223230000 +0000" stop="20261224011500 +0000" channel="24TV.tr@SD">
     <title lang="tr">Açık Görüş</title>
@@ -42593,6 +42807,15 @@ Piyasalarda bugün ne oldu, şu an ne oluyor, gelecekte ne olabilir? Tüm bu sor
     <title lang="tr">Paula Zahn İle Cinayet Dosyası</title>
     <desc lang="tr">Öldürülen bir gencin cesedi gizemli bir şekilde Iowa kırsalında ortaya çıkar. Küçücük bir ipucu, katili adalete teslim etmeye yetecek mi?</desc>
     <category lang="tr">Yaşam</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/47/170026707688e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/17/170026707687e87ecbc8.jpg" />
+  </programme>
+  <programme start="20261223233500 +0000" stop="20261224002000 +0000" channel="DiscoveryChannel.tr@SD">
+    <title lang="tr">Tamirat Tadilat</title>
+    <desc lang="tr">Mike ABD&apos;nin en iyi arabalarından biri olan Dodge Charger bulabilmek için Amerika&apos;ya gider. Ama böylesine prestijli arabanın fiyatı oldukça yüksek. Bundan kâr edebilecek mi acaba?</desc>
+    <category lang="tr">Belgesel</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/36/150026171733e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261217/6/150026171732e87f6bcc.jpg" />
   </programme>
   <programme start="20261223234500 +0000" stop="20261224020000 +0000" channel="TGRTHaber.tr@SD">
     <title lang="tr">Gürkan Hacır ile Taksim Meydanı</title>
