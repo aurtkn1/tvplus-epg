@@ -6662,12 +6662,14 @@ Tüm şehir, ani değişimler gösteren, ölümcül siklonların insafına kalm�
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261220/59/220422864793e87fbbce.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261220/94/220422864792e87fbbce.jpg" />
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226194500 +0000" channel="TV85.tr@SD">
-    <title lang="tr">Sinema</title>
-    <desc lang="tr">Beğeni toplayan yerli ve yabancı yapıtların ekrana geldiği film kuşağı...</desc>
+  <programme start="20261226170000 +0000" stop="20261226183000 +0000" channel="TV85.tr@SD">
+    <title lang="tr">Kolpaçino</title>
+    <desc lang="tr">Her şey Tayfun’un sosyeteye özenip, mafya babası olan Ateş Bey’in paralarını çalmasıyla başlamıştır. Ancak kısa zamanda yakayı ele veren Tayfun, büyük bir tehdidin altına girmiştir. Ona bir hafta içinde elli bin dolar getirmesi söylenmiştir. Aklına mahallenin abisi Sabri gelir ve hemen onun yanına koşar. 
+
+Sabri, alemin duayenlerinden sayılan, her şeyi görmüş ve yaşamış birisidir. Tayfun&apos;a parayı illegal bir kumarhane açarak toparlama fikrini verir. Tayfun’un yeni ve temiz bir mekan bulması gerekmektedir. Tayfun, önceden mal sattığı ve aynı zamanda sonradan görme zengin aile çocuğu olan arkadaşı Özgür&apos;den yardım ister.</desc>
     <category lang="tr">Film</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/99/150021946569e87ecbc8.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/61/150021945568e87ecbc8.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/23/084110854392e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/51/084110854391e87ecbc8.jpg" />
   </programme>
   <programme start="20261226170000 +0000" stop="20261226200000 +0000" channel="Tele1.tr@SD">
     <title lang="tr">TELE 1</title>
@@ -6982,6 +6984,11 @@ Günün flaş gelişmeleri, son dakika haberleri ve canlı bağlantılar Spor Ak
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261221/20/220429950590e8805bd2.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261221/68/220429950589e8805bd2.jpg" />
   </programme>
+  <programme start="20261226183000 +0000" stop="20261226213000 +0000" channel="TV85.tr@SD">
+    <title lang="tr">Attack Muaythai</title>
+    <category lang="tr">Eğlence</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/99/084110854398e87ecbc8.jpg" />
+  </programme>
   <programme start="20261226183000 +0000" stop="20261226204500 +0000" channel="Sinema1002.tr@SD">
     <title lang="tr">Deli Dolu</title>
     <desc lang="tr">İtalya&apos;nın varlıklı ve soylu bir ailesinden gelen Beatrice, yaşamını bir süredir psikolojik rehabilitasyon merkezinde geçirmektedir. Öncesinde ailesine ve çevresine yaşattıklarından dolayı artık yarı hapis hayatı yaşayan bir kadındır. Yaşadığı rehabilitasyon merkezine bir gün Donatella adında yeni bir genç kadın gelir. İlk bakışta sadece bacağı sakattır ama sorunu görünenden çok daha derindir. Donatella başta reddetse de Beatrice onu günlük yaşamında asla rahat bırakmayacak, içine kapanık bu kadına kendi yöntemleriyle yaklaşacaktır</desc>
@@ -7245,13 +7252,6 @@ Maraz Ali ise İstanbul’un en büyük suç çetesinin lideridir. Dışarıdan 
     <category lang="tr">Müzik</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261220/2/220440137119e87f6bcc.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261220/59/220440137118e87f6bcc.jpg" />
-  </programme>
-  <programme start="20261226194500 +0000" stop="20261226221500 +0000" channel="TV85.tr@SD">
-    <title lang="tr">Sinema</title>
-    <desc lang="tr">Beğeni toplayan yerli ve yabancı yapıtların ekrana geldiği film kuşağı...</desc>
-    <category lang="tr">Film</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/79/220421387728e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/5/220421387727e87f1bca.jpg" />
   </programme>
   <programme start="20261226195000 +0000" stop="20261226203500 +0000" channel="DiscoveryChannel.tr@SD">
     <title lang="tr">Bilinmeyene Yolculuk</title>
@@ -7752,6 +7752,13 @@ Sağlıklı iletişim yollarını keşfetmek ve birbirimizi daha iyi anlamak iç
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261221/11/220425179888e8805bd2.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261221/38/220425179887e8805bd2.jpg" />
   </programme>
+  <programme start="20261226213000 +0000" stop="20261227001500 +0000" channel="TV85.tr@SD">
+    <title lang="tr">Bizimkiler</title>
+    <desc lang="tr">Bir apartmanda oturan, yöneticisinden kapıcısına kadar, yedi farklı ailenin gündelik yaşamı ve birbirleriyle ilişkileri komik bir dille aktarılıyor. Aksi yönetici Sabri Bey, kurnaz kapıcı Cafer, sarhoş Cemil, Şair Cenap, iş adamı Şükrü Bey, doktor Türkan ve Alman Ulviye... Bu apartmanda kavga, didişme ve komedi eksik olmuyor.</desc>
+    <category lang="tr">Dizi</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/49/084110854405e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/7/084110854404e87ecbc8.jpg" />
+  </programme>
   <programme start="20261226213000 +0000" stop="20261226220000 +0000" channel="TRTAvaz.tr@SD">
     <title lang="tr">Avaz Gündem</title>
     <desc lang="tr">Türkiye ve dünya gündeminden başlıkların yanı sıra Türk dünyasına ait özel dosyalar, canlı bağlantılar ve bölgesel haberler ekranlara taşınıyor.</desc>
@@ -7979,13 +7986,6 @@ Savaş çıktığında köyde yaşayan herkesi üzen gelişmeler yaşanır. Tür
     <category lang="tr">Film</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261221/91/220419220343e8800bd0.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261221/6/220419220342e8800bd0.jpg" />
-  </programme>
-  <programme start="20261226221500 +0000" stop="20261227001500 +0000" channel="TV85.tr@SD">
-    <title lang="tr">Bizimkiler</title>
-    <desc lang="tr">Bir apartmanda oturan, yöneticisinden kapıcısına kadar, yedi farklı ailenin gündelik yaşamı ve birbirleriyle ilişkileri komik bir dille aktarılıyor. Aksi yönetici Sabri Bey, kurnaz kapıcı Cafer, sarhoş Cemil, Şair Cenap, iş adamı Şükrü Bey, doktor Türkan ve Alman Ulviye... Bu apartmanda kavga, didişme ve komedi eksik olmuyor.</desc>
-    <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/59/220421384624e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/85/220421384623e87f1bca.jpg" />
   </programme>
   <programme start="20261226221500 +0000" stop="20261227001500 +0000" channel="Sinema2.tr@SD">
     <title lang="tr">Morbius</title>
@@ -10613,11 +10613,11 @@ Ailesine çok çektiren, ne okuyan ne de çalışıp hayatını bir düzene soka
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/51/120659051718e87ecbc8.jpg" />
   </programme>
   <programme start="20261227063000 +0000" stop="20261227093000 +0000" channel="TV85.tr@SD">
-    <title lang="tr">Onları Yükseğe As</title>
-    <desc lang="tr">Eski bir kanun adami satin aldigi sigir sürüsünü götürürken dokuz kisi onu hirsiz sanarak elindeki belgeye ragmen asar.</desc>
+    <title lang="tr">Aşk Ve İntikam</title>
+    <desc lang="tr">Sinemalarımızda yıllar önce Aşk ve İntikam&apos;&apos; adıyla gösterilen film, arkadaşı tarafından yarı yolda bırakılan bir kanun kaçağının intikam alma mücadelesini anlatıyor. Meksika&apos;daki bir banka soygunu sonrası kanundan kaçan Dad Longworth çalıntı altınları almanın ve ortağı Rio&apos;dan kurtulmanın bir yolunu bulur. Yakalanan ama yıllar sonra hapisten kaçan Rio, intikam amacıyla Dad&apos;i aramaya başlar. Rio, Dad&apos;in California&apos;da saygın bir şerif olduğunu öğrenir. Ondan intikam almaya gider ama bu sırada üvey kızına aşık olur ve olaylar iyice içinden çıkılmaz bir hal alır.</desc>
     <category lang="tr">Film</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/68/220421385656e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/68/220421385655e87f1bca.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/34/084110854413e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/92/084110854412e87ecbc8.jpg" />
   </programme>
   <programme start="20261227064300 +0000" stop="20261227070500 +0000" channel="DiscoveryChannel.tr@SD">
     <title lang="tr">Nasıl Yapılmış?</title>
@@ -14393,10 +14393,11 @@ Günün flaş gelişmeleri, son dakika haberleri ve canlı bağlantılar Spor Ak
   </programme>
   <programme start="20261227170000 +0000" stop="20261227210000 +0000" channel="NOWTV.tr@SD">
     <title lang="tr">Ömür Usta</title>
-    <desc lang="tr">Kocası tarafından terk edildikten sonra oto sanayide ustalık yapmaya başlayan Ömür&apos;ün hayattaki tek gayesi, çocuklarına onurlu bir gelecek sunmaktır. Ömür&apos;ün verdiği bu yaşam mücadelesi, tıp fakültesinde okuyan oğlu Mete&apos;nin yoksulluktan kaçma hırsıyla büyük bir sınava dönüşür. Yoksul hayatından utanan ve gösterişli bir ailenin kızı olan İpek&apos;e âşık olan Mete, gerçek kimliğini saklayarak çifte bir hayat yaşamaya başlar. Ömür&apos;ün çocukları için kurduğu güvenli liman sadece Mete&apos;nin yalanlarıyla değil, büyük oğlu Cüneyt&apos;in sürüklendiği karanlık çıkmazlar ve kızı Nazlı&apos;nın tek başına yüzleşmek zorunda kalacağı beklenmedik gerçeklerle de temelinden sarsılacaktır.</desc>
+    <desc lang="tr">Boşanmanın ardından özgürlüğüne kavuşan Ömür hem kendi şirketini kurmak hem de yarım kalan eğitimini tamamlamak için yeni bir yola çıkar. Ancak Yıldız&apos;ı eve alması ve tüm kararları tek başına vermesi, çocuklarıyla arasındaki gerilimi yeniden tırmandırır. Öte yandan ilk kez hiçbir engel olmadan karşı karşıya gelen Ömür ile Tunç arasındaki yakınlaşma, gizli bir krizi de beraberinde getirir. Evliliğinin bitişini kabullenemeyen Nevra, İpek&apos;i geri kazanmak için tehlikeli bir oyuna başvurur. Tunç ile Ömür&apos;ün arasına aşılması zor bir duvar örmeye niyetlenen Nevra, hamlesini bu kez doğrudan Mete üzerinden yapar. Yaşadığı büyük sarsıntının ardından hayatını düzene sokmak isteyen Cüneyt ise Dilara ile temiz bir sayfa
+açmak için adım atar. Ancak Vildan&apos;ın öfkesi peşlerini bırakmaz. Tefecilerin elinde zamanı iyice daralan Fikret, canını kurtarmak için Ömür&apos;ü hedef hâline getirir. Her şeyin nihayet yoluna girdiğini sandıkları o gece, kapıya dayanan büyük hesaplaşmayla geri dönülmez bir fırtına kopacaktır.</desc>
     <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261221/49/220423458282e87f6bcc.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261221/44/220423458281e87f6bcc.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/72/120017722741e8805bd2.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/92/120017722740e8805bd2.jpg" />
   </programme>
   <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="BloombergHT.tr@SD">
     <title lang="tr">Aslı Şafak&apos;la İşin Aslı</title>
@@ -14448,10 +14449,15 @@ Günün flaş gelişmeleri, son dakika haberleri ve canlı bağlantılar Spor Ak
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261221/4/220424477926e87f6bcc.jpg" />
   </programme>
   <programme start="20261227170000 +0000" stop="20261227204500 +0000" channel="TRT1.tr@SD">
-    <title lang="tr">Dizi</title>
+    <title lang="tr">Teşkilat</title>
+    <desc lang="tr">Barlas ve müttefikleri ifşa olmuş, arkalarında hiçbir devlet kalmamıştır. Dünya basını manşetlerini değiştirmiş, gerçek suçluları ilan etmiştir. Altay ve ekibi görevde başarıya ulaşmalarına rağmen henüz hiçbir şeyin bitmediğinin farkındadır.
+
+Yahya&apos;nın beklenmedik hamlesi Korkut&apos;u harekete geçirir. Sait, Yahya&apos;dan geçmişin hesabını sorarken Yahya ölümle burun buruna gelecektir. Korkut ise kabul etmese de gittikçe daha fazla bağlandığı babasını kurtarmanın peşindedir.
+
+Barlas&apos;ın sığınabileceği tek bir liman kalmıştır. Altay, Barlas&apos;a ulaşmak için önce Ecel ile hesaplaşmalı, geçmişin hesabını tamamen kapatmalıdır. Teşkilat düşmanın yeni planını bertaraf etmek için harekete geçerken beklenmedik bir adım bütün dengeleri değiştirecektir.</desc>
     <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261221/19/220431743405e8805bd2.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261221/54/220431742404e8805bd2.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/29/110017427614e87fbbce.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/30/110017427613e87fbbce.jpg" />
   </programme>
   <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="UlkeTV.tr@SD">
     <title lang="tr">En İyisi Gezmek</title>
@@ -14488,12 +14494,12 @@ Günün flaş gelişmeleri, son dakika haberleri ve canlı bağlantılar Spor Ak
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261221/76/220425179880e8805bd2.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261221/97/220425179879e8805bd2.jpg" />
   </programme>
-  <programme start="20261227170000 +0000" stop="20261227184500 +0000" channel="TV85.tr@SD">
-    <title lang="tr">Öz Hakiki Karakol</title>
-    <desc lang="tr">Hasan ve arkadaşları, sahte bir karakul kurarlar. Amaçları hem kasabanın asayişini sağlamak hem de kumarhaneyi soymaktır. Fakat karakola devlet tarafından atanan iki polis stayjer, işleri içinde çıkılmaz bir hale sokar.</desc>
+  <programme start="20261227170000 +0000" stop="20261227183000 +0000" channel="TV85.tr@SD">
+    <title lang="tr">Kolpaçino Bomba</title>
+    <desc lang="tr">Zengin bir ailenin oğlu olan Özgür, hayatından memnun değildir. Ne cimri babasından destek görmektedir, ne de zengin kayınpederinden... Özgür&apos;ün geçmişte sevgilisi olan Şale, çıkaracağı albüm için maddi destek beklemektedir. Bu desteği bulamayınca Özgür&apos;ü, gizlice çektiği bir şantaj kasetiyle tehdit etmeye karar verir. Kalbi kırık bir kadının intikamı gibi görünen bu durumun arkasında aslında başka hesaplar vardır.</desc>
     <category lang="tr">Film</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/83/220421387712e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/37/220421387711e87f1bca.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/13/084110854421e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/23/084110854420e87ecbc8.jpg" />
   </programme>
   <programme start="20261227170000 +0000" stop="20261227200000 +0000" channel="Tele1.tr@SD">
     <title lang="tr">TELE 1</title>
@@ -14843,6 +14849,13 @@ Açılışlar, davetler, renkli organizasyonlar ve daha fazlası Hande Uluğ&apo
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261222/39/220427267635e8800bd0.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261222/73/220427267634e8800bd0.jpg" />
   </programme>
+  <programme start="20261227183000 +0000" stop="20261227213000 +0000" channel="TV85.tr@SD">
+    <title lang="tr">İz Peşinde</title>
+    <desc lang="tr">TİVİ6 KOVBOY (WESTERN) SİNEMA KUŞAĞI</desc>
+    <category lang="tr">Film</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/34/084110855429e87ecbc8.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/49/084110855428e87ecbc8.jpg" />
+  </programme>
   <programme start="20261227183000 +0000" stop="20261227193000 +0000" channel="TRTAvaz.tr@SD">
     <title lang="tr">Kendi Gök Kubbemiz</title>
     <desc lang="tr">Tufan GÜNDÜZ moderatörlüğünde Türk dünyası ortak tarih anlatısı ekseninde Türk kültürünün ortaklığınıvurgulayarak bağları güçlendirmek hedeflenmiştir.</desc>
@@ -14891,13 +14904,6 @@ Bu durumdan faydalanmak isteyen mahalle sakinlerinin aklına güzel bir fikir ge
     <category lang="tr">Film</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261221/80/220423489386e87f6bcc.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261221/56/220423489385e87f6bcc.jpg" />
-  </programme>
-  <programme start="20261227184500 +0000" stop="20261228200000 +0000" channel="TV85.tr@SD">
-    <title lang="tr">Kahraman Süvariler</title>
-    <desc lang="tr">Bir demiryolu yapım merkezini imha etmekle görevli süvari alayının serüvenleri... Hikayeye güneyli Miss Hannah&apos;ın dahil olmasıyla, subaylar arasında sorunlar başlar.</desc>
-    <category lang="tr">Film</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/83/220421387720e87f1bca.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/44/220421387719e87f1bca.jpg" />
   </programme>
   <programme start="20261227185000 +0000" stop="20261227185500 +0000" channel="ANews.tr@SD">
     <title lang="tr">Sports</title>
@@ -21581,12 +21587,16 @@ Tarık&apos;ın ölümünün ardındaki sır, çok daha büyük bir sırrın kap
   </programme>
   <programme start="20261228170000 +0000" stop="20261228211500 +0000" channel="TRT1.tr@SD">
     <title lang="tr">Evlilik Güzeldir</title>
-    <desc lang="tr">Hayatı boyunca binlerce çiftin nikâhını kıyan Mesut Bahtiyar, yüz bininci nikâhıyla büyük bir rekora imza atar. Gelgelelim, bu rekortmen nikâh memurunun beş kızının beşi de bekârdır. Kızlarının hazırladığı sürpriz kutlama Mesut&apos;u duygulandırırken, başkalarının mutluluğuna şahitlik eden Mesut Bahtiyar&apos;ın asıl sınavı kendi evinde başlar.
+    <desc lang="tr">Yasemin ile Sinan, balaylarını yarıda bırakıp bavullarıyla Mesut Baba&apos;nın evine dönüyor. Aycan da oğlunu bir an olsun yalnız bırakmak istemiyor. 
 
-Kızı Yasemin&apos;in üç yıldır onunla tanıştırmadığı erkek arkadaşı Sinan&apos;la tesadüfen karşılaşan Mesut, genç adamın niyetini öğrenmek ister. Bu görüşmenin ardından Sinan&apos;ın ailesinin İstanbul&apos;a gelişi, Bahtiyarların eski konağında yaşanacakların ilk habercisi olur.</desc>
+Murat ile Zeynep yeniden yan yana geliyor. Murat birlikte çalışmayı teklif ederken Zeynep onun doğum günü için bir sürpriz hazırlıyor. 
+
+Can&apos;ın gönlünü almak isteyen Aslı, bütün günü onun ofisinde geçiriyor. Aslı&apos;nın yeni işindeki başarısı Can&apos;ı sevindirirken Demir Koral&apos;ın sunduğu fırsat aklında soru işaretleri yaratıyor.
+
+Servet, Sinan&apos;ın kaybettiği paranın izini sürerek dost bildiği insanlarla ilgili gerçeği ortaya çıkarıyor. Sinan yaşadığı ihanetle yüzleşirken Servet, Taygun&apos;la hesaplaşmaya karar veriyor.</desc>
     <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261222/59/220423327668e8800bd0.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261222/7/220423327667e8800bd0.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/63/120017301629e87fbbce.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/60/120017301628e87fbbce.jpg" />
   </programme>
   <programme start="20261228170000 +0000" stop="20261228220000 +0000" channel="DreamTurk.tr@SD">
     <title lang="tr">Dream Türk En İyiler</title>
