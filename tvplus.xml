@@ -7734,12 +7734,12 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261224/49/220420463736e87ecbc8.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261224/1/220420463735e87ecbc8.jpg" />
   </programme>
-  <programme start="20261229211500 +0000" stop="20261229233500 +0000" channel="TRT1.tr@SD">
+  <programme start="20261229211500 +0000" stop="20261229232000 +0000" channel="TRT1.tr@SD">
     <title lang="tr">Güneşli Günler</title>
     <desc lang="tr">Toroslarda keçi sürüleri ve kıl çadırlar arasında konargöçer bir hayat sürdüren Sarıkeçili Yörüğü ailenin yaşamı, Güneş&apos;in üniversite sınavında Türkiye birincisi olmasıyla değişiyor. Kızlarının hayallerini kendi hayalleri bilen aile, onun geleceği için yıllardır sürdürdükleri yaşamı geride bırakmayı göze alıyor. Eşyalarını kırmızı kamyonetlerine yükleyip umutla İstanbul&apos;a doğru yola çıkan aile, şehrin lüks bir apartmanında yaşayan akrabalarının kapısını çalıyor. Bu yolculuk yalnızca onların değil, karşılarına çıkacak insanların da hayatını değiştirecek yepyeni bir hikâyenin başlangıcı oluyor.</desc>
     <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261228/12/220430322974e87ecbc8.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261228/85/220430321973e87ecbc8.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/89/080016861449e87fbbce.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/83/080016861448e87fbbce.jpg" />
   </programme>
   <programme start="20261229211500 +0000" stop="20261229221500 +0000" channel="TV85.tr@SD">
     <title lang="tr">En İyi Nakavtlar</title>
@@ -8314,6 +8314,15 @@ Bu arada peşine düşen kiralık katillerle de mücadele etmek zorunda kalır. 
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/95/220437599391e87f6bcc.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261225/43/220437599390e87f6bcc.jpg" />
   </programme>
+  <programme start="20261229232000 +0000" stop="20261230001500 +0000" channel="TRT1.tr@SD">
+    <title lang="tr">Seksenler</title>
+    <desc lang="tr">Klasik bir Türk ailesinin yaşamını konu alan eğlenceli bir dönem sit-com&apos;u... Sosyal hayattaki değişim, hayatımıza giren yeniliklerin bizleri nasıl etkilediği gözler önüne seriliyor. Seksenler dizisi bize kaybettiğimiz insani değerleri yeni nesillere tekrar kazandırmak amacıyla geçmişe yapılmış eğlenceli bir yolculuk... 
+
+Çocuklar; sobayı, merdaneli makineyi, pul yapıştırıp yolladığımız mektupları, anket defterlerini, siyah önlükleri, kolalı yakaları, sokaklarda koşturarak sürdüğümüz telli arabaları, misket dolu torbaları ilk defa bu dizide görecek.</desc>
+    <category lang="tr">Dizi</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/37/080016862457e87fbbce.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/80/080016861456e87fbbce.jpg" />
+  </programme>
   <programme start="20261229232000 +0000" stop="20261230000500 +0000" channel="DMAX.tr@SD">
     <title lang="tr">Atlantis&apos;in Peşinde</title>
     <desc lang="tr">Stel ve Jess, Sicilya&apos;ya giderek Avrupa&apos;nın en büyük aktif volkanını inceliyor. Araştırmaları sonucunda gizli bir labirente ve gizemli bir sualtı dikilitaşına ulaşıyorlar.</desc>
@@ -8397,15 +8406,6 @@ Bu arada peşine düşen kiralık katillerle de mücadele etmek zorunda kalır. 
     <category lang="tr">Belgesel</category>
     <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/25/220441608555e8805bd2.jpg" />
     <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/56/220441608554e8805bd2.jpg" />
-  </programme>
-  <programme start="20261229233500 +0000" stop="20261230001500 +0000" channel="TRT1.tr@SD">
-    <title lang="tr">Seksenler</title>
-    <desc lang="tr">Klasik bir Türk ailesinin yaşamını konu alan eğlenceli bir dönem sit-com&apos;u... Sosyal hayattaki değişim, hayatımıza giren yeniliklerin bizleri nasıl etkilediği gözler önüne seriliyor. Seksenler dizisi bize kaybettiğimiz insani değerleri yeni nesillere tekrar kazandırmak amacıyla geçmişe yapılmış eğlenceli bir yolculuk... 
-
-Çocuklar; sobayı, merdaneli makineyi, pul yapıştırıp yolladığımız mektupları, anket defterlerini, siyah önlükleri, kolalı yakaları, sokaklarda koşturarak sürdüğümüz telli arabaları, misket dolu torbaları ilk defa bu dizide görecek.</desc>
-    <category lang="tr">Dizi</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261224/40/220422319536e8805bd2.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261224/28/220422319535e8805bd2.jpg" />
   </programme>
   <programme start="20261229234000 +0000" stop="20261230004000 +0000" channel="TRTTurk.tr@SD">
     <title lang="tr">Benim Güzel Ailem</title>
@@ -15443,10 +15443,10 @@ Siyasetin ve Türkiye gündeminin nabzı konunun uzmanlarıyla ekrana geliyor.</
   </programme>
   <programme start="20261230200000 +0000" stop="20261230220000 +0000" channel="TRT1.tr@SD">
     <title lang="tr">Tuner</title>
-    <desc lang="tr">Piyanoların en ince seslerini bile ayırt edebilen yetenekli akortçu, işindeki hassasiyetinin ona bambaşka kapılar açabileceğini fark eder. Ancak bu yeni beceriyi farklı amaçlarla kullanmaya başlaması, onu giderek daha tehlikeli bir dünyanın içine çeker. Verdiği kararlar, güvenli ve düzenli hayatını tehdit ederken ahlaki sınırlarını da sorgulamasına neden olur.</desc>
+    <desc lang="tr">Piyanoların en ince seslerini bile ayırt edebilen yetenekli bir akortçu, bu özelliğinin kendisine farklı kapılar açabileceğini keşfeder. Yeteneğini farklı amaçlarla kullanmaya başlayan adam, giderek tehlikeli bir dünyanın içine sürüklenir. Aldığı kararlar, düzenli hayatını tehdit ederken ahlaki sınırlarını da sorgulamasına yol açar.</desc>
     <category lang="tr">Film</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261228/83/220430322998e87ecbc8.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261228/10/220430322997e87ecbc8.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/75/080016862465e87fbbce.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/39/080016862464e87fbbce.jpg" />
   </programme>
   <programme start="20261230200000 +0000" stop="20261230223000 +0000" channel="UlkeTV.tr@SD">
     <title lang="tr">Ülkede Bu Gece</title>
@@ -22514,10 +22514,10 @@ Dünyada ve Türkiye&apos;de olup biten tüm gelişmeler Ana Haber&apos;de izley
   </programme>
   <programme start="20261231164500 +0000" stop="20261231214500 +0000" channel="TV8.tr@SD">
     <title lang="tr">O Ses Türkiye Yılbaşı Özel</title>
-    <desc lang="tr">Ünlü isimler sahneye çıkıp en sevdikleri şarkıları söylüyor.</desc>
+    <desc lang="tr">O Ses Türkiye Yılbaşı Özel&apos;de izleyicileri büyük sürprizler bekliyor. Murat Boz, Seda Sayan, Hadise ve İbrahim Büyükak ile Eser Yenenler&apos;in jüri koltuğunda yer aldığı programda birbirinden ünlü isimler sahneye çıkıyor. Bülent İnal, Melis İşiten, Devrim Özkan - Rıza Sarıtaş, Ekin Koç, Gökhan Alkan, Büşra Develi, Toygan Avanoğlu gibi ünlüler en sevdikleri şarkıları seslendirirken, Serdar Ortaç, Karm6, Arem - Arman, Eypio ve kendine özgü müzik tarzıyla Tekir performanslarıyla geceye renk katıyor.</desc>
     <category lang="tr">Eğlence</category>
-    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/19/220423823616e8800bd0.jpg" />
-    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261226/39/220423823615e8800bd0.jpg" />
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/17/074111597255e87f6bcc.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/64/074111597254e87f6bcc.jpg" />
   </programme>
   <programme start="20261231164500 +0000" stop="20261231183000 +0000" channel="SinemaKomedi.tr@SD">
     <title lang="tr">Aile Evinde Noel Yemeği</title>
@@ -43681,6 +43681,8 @@ Savaş çıktığında köyde yaşayan herkesi üzen gelişmeler yaşanır. Tür
     <title lang="tr">Çok Gezenti</title>
     <desc lang="tr">Burak Akkul sizin için en uygun ve eğlenceli yerleri keşfediyor...</desc>
     <category lang="tr">Gezi &amp; Seyahat</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/46/070016922816e8800bd0.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/65/070016922815e8800bd0.jpg" />
   </programme>
   <programme start="20270103221500 +0000" stop="20270104003000 +0000" channel="Sinema2.tr@SD">
     <title lang="tr">Masumlar</title>
@@ -43888,6 +43890,8 @@ Ailesine çok çektiren, ne okuyan ne de çalışıp hayatını bir düzene soka
 
 Üstelik Cevahir gelir gelmez sadece ailesini değil, bütün mahalleyi de karıştırmayı başarır. Evlenip Almanya’ya gitmeden önceki sevgilisi Şükufe artık ezeli düşmanı Koyu Bilal ile birliktedir. Bunu öğrenen Cevahir ortalığı birbirine katar.</desc>
     <category lang="tr">Dizi</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/78/070016923824e8800bd0.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/72/070016923823e8800bd0.jpg" />
   </programme>
   <programme start="20270103233000 +0000" stop="20270104010000 +0000" channel="SinemaAksiyon.tr@SD">
     <title lang="tr">İntikam Kılıcı</title>
@@ -44105,6 +44109,8 @@ Cumali sayesinde, Tarlabaşı&apos;nda bir otele yerleşen Baran, Berfo&apos;nun
     <title lang="tr">Çocuklar Duymasın</title>
     <desc lang="tr">Sert, aslında ne kadar duygusal olsa da duygularını göstermekten kaçınan, anti romantik, kıskanç Taş Fırın erkeği Haluk ile modern, kariyerinin zirvesinde olan ve romantizm beklentisinden hiç vazgeçmeyen Meltem’in evlilikleri, dostlarıyla ilişkileri, iş hayatları ve ev içi küçük problemleri her zamanki gibi ön plandadır. Artık çocuklar büyümüş ve her ikisi de evden gitmiştir. Ancak Haluk ve Meltem, Emine ve Emine’nin kayınvalidesi Kükrek Kadriye sayesinde hiç yalnız kalmazlar. Dominant teyze Gönül ve Zero Tuna’nın gündemi TEOG’dur. Çocukları Beton Orçun ve Merve TEOG sınavına hazırlanmaktadır. Bir TEOG annesi olan Gönül, çocukları internetten uzaklaştırıp ders çalışmalarını sağlamak için elinden geleni yapar.</desc>
     <category lang="tr">Dizi</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/88/070016923832e8800bd0.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/37/070016923831e8800bd0.jpg" />
   </programme>
   <programme start="20270104010000 +0000" stop="20270104024500 +0000" channel="SinemaAksiyon.tr@SD">
     <title lang="tr">Kanunsuz Topraklarda</title>
@@ -44248,6 +44254,8 @@ Bir yandan aşık olduğu Seyhan, bir yandan peşini bırakmayan ilk aşkı Ahse
     <title lang="tr">Yeşil Doğa</title>
     <desc lang="tr">Yeşil Doğa kuşağında, çevre sorunları üzerine yoğunlaşılıyor. İslamoğlu, susuzluk, kuraklık, orman yangınları, bio çeşitlilik gibi konuları Anadolu&apos;nun dört bir yanından uzman görüşleri ve halk röportajlarıyla aktarıyor.</desc>
     <category lang="tr">Haber</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/8/070016923840e8800bd0.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/40/070016923839e8800bd0.jpg" />
   </programme>
   <programme start="20270104020000 +0000" stop="20270104050000 +0000" channel="ATV.tr@SD">
     <title lang="tr">Hercai</title>
@@ -44349,6 +44357,8 @@ Midyat’ın binlerce yıllık geçmişinin izleri üzerinde yeşeren bir aşk h
     <title lang="tr">Müzik</title>
     <desc lang="tr">Son dönemde en çok istek alan şarkılar ve türküler Klip Saati&apos;nde... Programda farklı müzik türlerine yer veriliyor.</desc>
     <category lang="tr">Müzik</category>
+    <icon src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/58/070016923848e8800bd0.jpg" />
+    <image src="https://izmaottvsc14.tvplus.com.tr:33207/CPS/images/universal/film/program/202612/20261229/22/070016923847e8800bd0.jpg" />
   </programme>
   <programme start="20270104023000 +0000" stop="20270104043000 +0000" channel="SinemaKomedi.tr@SD">
     <title lang="tr">Gece Kuşu</title>
